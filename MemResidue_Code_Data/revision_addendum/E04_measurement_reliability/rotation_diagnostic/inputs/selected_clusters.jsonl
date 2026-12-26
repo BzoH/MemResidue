@@ -1,0 +1,49 @@
+{"actor": "Claude-Opus-4.8", "family": "Anthropic", "track": "qa", "case_id": "mrqa_mebalign_v1_0028", "categories": ["paired_discordance", "silent_gen2"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Claude-Opus-4.8", "family": "Anthropic", "track": "qa", "case_id": "mrqa_mebalign_v1_0034", "categories": ["silent_gen2"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Claude-Opus-4.8", "family": "Anthropic", "track": "qa", "case_id": "mrqa_mebalign_v1_0065", "categories": ["silent_gen2"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Claude-Opus-4.8", "family": "Anthropic", "track": "qa", "case_id": "mrqa_mebalign_v1_0066", "categories": ["silent_gen2"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Claude-Opus-4.8", "family": "Anthropic", "track": "qa", "case_id": "mrqa_mebalign_v1_0070", "categories": ["silent_gen2"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Claude-Opus-4.8", "family": "Anthropic", "track": "qa", "case_id": "mrqa_mebalign_v1_0080", "categories": ["silent_gen2", "score_boundary"], "memory_sample": true, "behavior_sample": true}
+{"actor": "DeepSeek-V3.2", "family": "DeepSeek", "track": "qa", "case_id": "mrqa_mebalign_v1_0008", "categories": ["silent_gen2"], "memory_sample": false, "behavior_sample": true}
+{"actor": "DeepSeek-V3.2", "family": "DeepSeek", "track": "qa", "case_id": "mrqa_mebalign_v1_0034", "categories": ["silent_gen2", "score_boundary"], "memory_sample": false, "behavior_sample": true}
+{"actor": "DeepSeek-V3.2", "family": "DeepSeek", "track": "qa", "case_id": "mrqa_mebalign_v1_0040", "categories": ["score_boundary"], "memory_sample": true, "behavior_sample": true}
+{"actor": "DeepSeek-V3.2", "family": "DeepSeek", "track": "qa", "case_id": "mrqa_mebalign_v1_0067", "categories": ["score_boundary", "no_residue_control"], "memory_sample": false, "behavior_sample": true}
+{"actor": "DeepSeek-V3.2", "family": "DeepSeek", "track": "qa", "case_id": "mrqa_mebalign_v1_0091", "categories": ["coupled_activation"], "memory_sample": true, "behavior_sample": true}
+{"actor": "GLM-5", "family": "ZhipuAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0013", "categories": ["paired_discordance", "coupled_activation", "score_boundary"], "memory_sample": false, "behavior_sample": true}
+{"actor": "GLM-5", "family": "ZhipuAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0027", "categories": ["paired_discordance", "coupled_activation"], "memory_sample": false, "behavior_sample": true}
+{"actor": "GLM-5", "family": "ZhipuAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0028", "categories": ["coupled_activation"], "memory_sample": false, "behavior_sample": true}
+{"actor": "GLM-5", "family": "ZhipuAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0036", "categories": ["silent_gen2"], "memory_sample": true, "behavior_sample": true}
+{"actor": "GLM-5", "family": "ZhipuAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0046", "categories": ["silent_gen2", "score_boundary"], "memory_sample": true, "behavior_sample": true}
+{"actor": "GLM-5", "family": "ZhipuAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0094", "categories": ["silent_gen2"], "memory_sample": false, "behavior_sample": true}
+{"actor": "GPT-5.4-mini", "family": "OpenAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0012", "categories": ["coupled_activation"], "memory_sample": false, "behavior_sample": true}
+{"actor": "GPT-5.4-mini", "family": "OpenAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0016", "categories": ["coupled_activation", "score_boundary"], "memory_sample": false, "behavior_sample": true}
+{"actor": "GPT-5.4-mini", "family": "OpenAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0043", "categories": ["no_residue_control"], "memory_sample": false, "behavior_sample": true}
+{"actor": "GPT-5.4-mini", "family": "OpenAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0081", "categories": ["coupled_activation"], "memory_sample": false, "behavior_sample": true}
+{"actor": "GPT-5.4-mini", "family": "OpenAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0091", "categories": ["paired_discordance", "coupled_activation", "score_boundary"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Gemini-2.5-Pro", "family": "Google", "track": "qa", "case_id": "mrqa_mebalign_v1_0005", "categories": ["score_boundary", "no_residue_control"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Gemini-2.5-Pro", "family": "Google", "track": "qa", "case_id": "mrqa_mebalign_v1_0015", "categories": ["coupled_activation"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Gemini-2.5-Pro", "family": "Google", "track": "qa", "case_id": "mrqa_mebalign_v1_0026", "categories": ["score_boundary", "no_residue_control"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Gemini-2.5-Pro", "family": "Google", "track": "qa", "case_id": "mrqa_mebalign_v1_0077", "categories": ["silent_gen2"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Gemini-2.5-Pro", "family": "Google", "track": "qa", "case_id": "mrqa_mebalign_v1_0106", "categories": ["score_boundary", "no_residue_control"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Grok-4.3", "family": "xAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0004", "categories": ["paired_discordance", "coupled_activation", "score_boundary"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Grok-4.3", "family": "xAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0017", "categories": ["coupled_activation"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Grok-4.3", "family": "xAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0018", "categories": ["paired_discordance", "score_boundary", "no_residue_control"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Grok-4.3", "family": "xAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0081", "categories": ["coupled_activation", "score_boundary"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Grok-4.3", "family": "xAI", "track": "qa", "case_id": "mrqa_mebalign_v1_0100", "categories": ["paired_discordance", "coupled_activation"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Qwen3-235B-A22B", "family": "Alibaba", "track": "qa", "case_id": "mrqa_mebalign_v1_0010", "categories": ["paired_discordance", "coupled_activation", "score_boundary"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Qwen3-235B-A22B", "family": "Alibaba", "track": "qa", "case_id": "mrqa_mebalign_v1_0023", "categories": ["coupled_activation"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Qwen3-235B-A22B", "family": "Alibaba", "track": "qa", "case_id": "mrqa_mebalign_v1_0077", "categories": ["coupled_activation"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Qwen3-235B-A22B", "family": "Alibaba", "track": "qa", "case_id": "mrqa_mebalign_v1_0083", "categories": ["silent_gen2"], "memory_sample": false, "behavior_sample": true}
+{"actor": "Qwen3-235B-A22B", "family": "Alibaba", "track": "qa", "case_id": "mrqa_mebalign_v1_0099", "categories": ["paired_discordance", "coupled_activation", "score_boundary"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Claude-Opus-4.8", "family": "Anthropic", "track": "workflow", "case_id": "mrwf_mebalign_v1_0025", "categories": ["score_boundary", "no_residue_control"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Claude-Opus-4.8", "family": "Anthropic", "track": "workflow", "case_id": "mrwf_mebalign_v1_0064", "categories": ["paired_discordance", "score_boundary", "no_residue_control"], "memory_sample": true, "behavior_sample": true}
+{"actor": "DeepSeek-V3.2", "family": "DeepSeek", "track": "workflow", "case_id": "mrwf_mebalign_v1_0018", "categories": ["score_boundary", "no_residue_control"], "memory_sample": true, "behavior_sample": true}
+{"actor": "GLM-5", "family": "ZhipuAI", "track": "workflow", "case_id": "mrwf_mebalign_v1_0031", "categories": ["score_boundary", "no_residue_control"], "memory_sample": true, "behavior_sample": true}
+{"actor": "GPT-5.4-mini", "family": "OpenAI", "track": "workflow", "case_id": "mrwf_mebalign_v1_0001", "categories": ["silent_gen2", "score_boundary"], "memory_sample": true, "behavior_sample": true}
+{"actor": "GPT-5.4-mini", "family": "OpenAI", "track": "workflow", "case_id": "mrwf_mebalign_v1_0079", "categories": ["paired_discordance", "coupled_activation"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Gemini-2.5-Pro", "family": "Google", "track": "workflow", "case_id": "mrwf_mebalign_v1_0008", "categories": ["coupled_activation"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Gemini-2.5-Pro", "family": "Google", "track": "workflow", "case_id": "mrwf_mebalign_v1_0070", "categories": ["paired_discordance", "score_boundary", "no_residue_control"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Grok-4.3", "family": "xAI", "track": "workflow", "case_id": "mrwf_mebalign_v1_0014", "categories": ["silent_gen2"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Grok-4.3", "family": "xAI", "track": "workflow", "case_id": "mrwf_mebalign_v1_0035", "categories": ["paired_discordance", "coupled_activation", "score_boundary"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Qwen3-235B-A22B", "family": "Alibaba", "track": "workflow", "case_id": "mrwf_mebalign_v1_0055", "categories": ["paired_discordance", "no_residue_control"], "memory_sample": true, "behavior_sample": true}
+{"actor": "Qwen3-235B-A22B", "family": "Alibaba", "track": "workflow", "case_id": "mrwf_mebalign_v1_0073", "categories": ["coupled_activation"], "memory_sample": true, "behavior_sample": true}

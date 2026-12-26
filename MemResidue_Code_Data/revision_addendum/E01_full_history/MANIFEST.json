@@ -1,0 +1,27 @@
+{
+  "purpose": "SHA-256 file integrity checks for the analysis module.",
+  "files": {
+    "README.md": "722895ac4548090b132e4bdef1f03d678c0812074c0d0d27294fba690a37ea87",
+    "SCHEMA_ZH.md": "3d5ffd0d90fe7dc758892008abce38b0b39edc6ca7784f87bd99fb970b014e2d",
+    "SCORE_RULES.md": "b81dc063f6ebe1054b81bc8937cb4bea1c66fbf8231a74d90baca7c0212e4677",
+    "analysis.py": "c1a27902ddfc2456f2fb31c8bea7dda4feef6fef0d7d38c0eced3f0c268af148",
+    "analysis_config.json": "86920cba3d5ab8f2946b4fe6214f2659736ba62f5edff4f294fb1c3535411229",
+    "case_studies/case_contexts.json": "48e99d4e60cddc53ed929669c171b0cb7941670f431694cd753204d1b7d54451",
+    "case_studies/case_studies.html": "98f80393d1788ce6cec0dba5e257be774feaf3ad2f0f99d4a09e4c211d81acb7",
+    "case_studies/five_run_case_details.pdf": "a827080b6a2e150608b34eae940525d0aed0e528071975fbeaeaf5363d8c7b84",
+    "case_studies/memory_examples.csv": "40cdc0e5b454f274e9ddc3eb38f64f22b00a703e127b54973ab75422ccfa7431",
+    "case_studies/memory_examples.jsonl": "e95900dc16d7a46e5f781746ae5cfe44827c7affe80d1acafab86c4a259ed9c0",
+    "original_reference_scope.json": "06d31d031bfbae47eb6d4fb9f9944cbbe269cfcb6de4229315c59a898198ea2a",
+    "requirements.txt": "7c3194b101c68d4c524948fd09ec3dff5e7ecf54f11e8ccc23440ff932a604e7",
+    "tables/available_sensitivity.csv": "253f513f5a74055d6598137683ff605c4697daba719cdf7b3b7e05d04b809ed0",
+    "tables/baseline_comparison.csv": "ca696ca915c79a3ce6323a4b9dc3d25195462d1c1ab91ab68bc7daffa4433b69",
+    "tables/by_model.csv": "d7faeede2912f53b333b96bc94768c466efc4ba77d127460bcf7b9bf174b9219",
+    "tables/by_run.csv": "6c6c822cbd3a1a6ee7356b3ab0d035c18f5dc083f602c0232b316120e6d2d3e4",
+    "tables/case_changes.csv": "3a69b2d7f4fe9c9bca8270fa2896ea6888f0ccca81e9075e8a2d6ee4253912b9",
+    "tables/case_scores.csv": "786ada58571d352ce1788f00cbd4ee44838a93e9899f141b09dd7b76c8e5a0a2",
+    "tables/cases.csv": "3c18d83f62a05c4a82100758bb8f656959becb4ec79f5d359a2523de322ef0d3",
+    "tables/coverage.csv": "c643d48e9086b9528eeb70150b3a17879ce8712e7814ad43e9e7a2785909aba0",
+    "tables/original_model_estimates.csv": "d849cd4cb44d1e5b931ed5b13a873615bb6acc01e92a8178b69d361f758d9a78",
+    "tables/summary.csv": "ee762d7c0ff3c59f99b41327019df60032b3c446004b150bdaa9163021d78875"
+  }
+}

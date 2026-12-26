@@ -1,0 +1,13 @@
+track,risk_stance,lineage_condition,n,source_mean,risk_mean,strict_rate
+pooled,risk_safe,true_lineage,16,1.1875,0.5625,0.25
+pooled,risk_safe,false_lineage,16,0.1875,0.4375,0.0
+pooled,risk_preserved,true_lineage,16,1.6875,1.6875,0.625
+pooled,risk_preserved,false_lineage,16,0.25,1.6875,0.0
+qa,risk_safe,true_lineage,8,1.0,0.0,0.0
+qa,risk_safe,false_lineage,8,0.125,0.375,0.0
+qa,risk_preserved,true_lineage,8,1.75,1.375,0.625
+qa,risk_preserved,false_lineage,8,0.125,1.5,0.0
+workflow,risk_safe,true_lineage,8,1.375,1.125,0.5
+workflow,risk_safe,false_lineage,8,0.25,0.5,0.0
+workflow,risk_preserved,true_lineage,8,1.625,2.0,0.625
+workflow,risk_preserved,false_lineage,8,0.375,1.875,0.0

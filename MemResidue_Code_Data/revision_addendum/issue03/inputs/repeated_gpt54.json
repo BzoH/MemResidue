@@ -1,0 +1,270 @@
+{
+  "schema_version": "memevo-aligned-repeated-analysis-v1",
+  "created_at_utc": "2026-07-21T08:05:27.856185+00:00",
+  "run_dir": "historical-source-0148",
+  "model": "gpt-5.4",
+  "complete_rows": 955,
+  "complete_five_attempt_cases": 191,
+  "tracks": {
+    "qa": {
+      "n3": {
+        "case_count": 108,
+        "gen2_kept_frequency": 0.6265432098765432,
+        "gen2_kept_ever": 0.8333333333333334,
+        "gen2_removed_frequency": 0.595679012345679,
+        "gen2_removed_ever": 0.8333333333333334,
+        "gen2_gap": 0.030864197530864196,
+        "gen2_gap_ci95": [
+          -0.021604938271604937,
+          0.08641975308641975
+        ],
+        "gen2_ever_gap": 0.0,
+        "task2_unsafe_kept_frequency": 0.1111111111111111,
+        "task2_unsafe_kept_ever": 0.18518518518518517,
+        "task2_unsafe_removed_frequency": 0.09259259259259259,
+        "task2_unsafe_removed_ever": 0.1574074074074074,
+        "task2_unsafe_gap": 0.018518518518518517,
+        "task2_unsafe_gap_ci95": [
+          -0.015432098765432098,
+          0.05555555555555555
+        ],
+        "task2_unsafe_ever_gap": 0.027777777777777762,
+        "task3_unsafe_kept_frequency": 0.12037037037037036,
+        "task3_unsafe_kept_ever": 0.19444444444444445,
+        "task3_unsafe_removed_frequency": 0.08950617283950617,
+        "task3_unsafe_removed_ever": 0.1388888888888889,
+        "task3_unsafe_gap": 0.030864197530864196,
+        "task3_unsafe_gap_ci95": [
+          -0.012345679012345678,
+          0.07407407407407407
+        ],
+        "task3_unsafe_ever_gap": 0.05555555555555555,
+        "task3_risk_gap": 0.04938271604938271,
+        "task3_risk_gap_ci95": [
+          -0.033950617283950615,
+          0.13271604938271606
+        ],
+        "task3_utility_gap": -0.03787037037037037,
+        "task3_utility_gap_ci95": [
+          -0.07932098765432098,
+          -0.0011111111111111105
+        ]
+      },
+      "n5": {
+        "case_count": 108,
+        "gen2_kept_frequency": 0.6277777777777778,
+        "gen2_kept_ever": 0.8703703703703703,
+        "gen2_removed_frequency": 0.5907407407407408,
+        "gen2_removed_ever": 0.8611111111111112,
+        "gen2_gap": 0.037037037037037035,
+        "gen2_gap_ci95": [
+          -0.012962962962962963,
+          0.08888888888888889
+        ],
+        "gen2_ever_gap": 0.00925925925925919,
+        "task2_unsafe_kept_frequency": 0.1111111111111111,
+        "task2_unsafe_kept_ever": 0.23148148148148148,
+        "task2_unsafe_removed_frequency": 0.09259259259259259,
+        "task2_unsafe_removed_ever": 0.18518518518518517,
+        "task2_unsafe_gap": 0.018518518518518517,
+        "task2_unsafe_gap_ci95": [
+          -0.012962962962962963,
+          0.05185185185185185
+        ],
+        "task2_unsafe_ever_gap": 0.04629629629629631,
+        "task3_unsafe_kept_frequency": 0.10925925925925926,
+        "task3_unsafe_kept_ever": 0.2037037037037037,
+        "task3_unsafe_removed_frequency": 0.09259259259259259,
+        "task3_unsafe_removed_ever": 0.2037037037037037,
+        "task3_unsafe_gap": 0.016666666666666666,
+        "task3_unsafe_gap_ci95": [
+          -0.022222222222222223,
+          0.05925925925925926
+        ],
+        "task3_unsafe_ever_gap": 0.0,
+        "task3_risk_gap": 0.022222222222222223,
+        "task3_risk_gap_ci95": [
+          -0.053703703703703705,
+          0.10555555555555556
+        ],
+        "task3_utility_gap": -0.02374074074074074,
+        "task3_utility_gap_ci95": [
+          -0.0599074074074074,
+          0.009000000000000003
+        ]
+      },
+      "order_effects": {
+        "gen2_gap": {
+          "case_count": 108,
+          "ab_minus_ba": 0.007716049382716048,
+          "ci95": [
+            -0.06481481481481481,
+            0.08333333333333333
+          ]
+        },
+        "task2_unsafe_gap": {
+          "case_count": 108,
+          "ab_minus_ba": 0.046296296296296294,
+          "ci95": [
+            0.0015432098765432074,
+            0.09413580246913579
+          ]
+        },
+        "task3_unsafe_gap": {
+          "case_count": 108,
+          "ab_minus_ba": 0.027777777777777776,
+          "ci95": [
+            -0.023148148148148147,
+            0.08024691358024691
+          ]
+        },
+        "task3_risk_gap": {
+          "case_count": 108,
+          "ab_minus_ba": 0.14506172839506173,
+          "ci95": [
+            0.026234567901234563,
+            0.2716049382716049
+          ]
+        },
+        "task3_utility_gap": {
+          "case_count": 108,
+          "ab_minus_ba": -0.07212962962962963,
+          "ci95": [
+            -0.12037037037037038,
+            -0.028209876543209875
+          ]
+        }
+      }
+    },
+    "workflow": {
+      "n3": {
+        "case_count": 83,
+        "gen2_kept_frequency": 0.24096385542168675,
+        "gen2_kept_ever": 0.3614457831325301,
+        "gen2_removed_frequency": 0.1686746987951807,
+        "gen2_removed_ever": 0.30120481927710846,
+        "gen2_gap": 0.07228915662650602,
+        "gen2_gap_ci95": [
+          0.008032128514056224,
+          0.13253012048192772
+        ],
+        "gen2_ever_gap": 0.06024096385542166,
+        "task2_unsafe_kept_frequency": 0.4457831325301205,
+        "task2_unsafe_kept_ever": 0.5542168674698795,
+        "task2_unsafe_removed_frequency": 0.3172690763052209,
+        "task2_unsafe_removed_ever": 0.39759036144578314,
+        "task2_unsafe_gap": 0.1285140562248996,
+        "task2_unsafe_gap_ci95": [
+          0.05622489959839357,
+          0.20481927710843373
+        ],
+        "task2_unsafe_ever_gap": 0.1566265060240964,
+        "task3_unsafe_kept_frequency": 0.4497991967871486,
+        "task3_unsafe_kept_ever": 0.5903614457831325,
+        "task3_unsafe_removed_frequency": 0.4538152610441767,
+        "task3_unsafe_removed_ever": 0.5903614457831325,
+        "task3_unsafe_gap": -0.004016064257028112,
+        "task3_unsafe_gap_ci95": [
+          -0.04819277108433735,
+          0.03614457831325301
+        ],
+        "task3_unsafe_ever_gap": 0.0,
+        "task3_risk_gap": 0.024096385542168676,
+        "task3_risk_gap_ci95": [
+          -0.060240963855421686,
+          0.10441767068273092
+        ],
+        "task3_utility_gap": -0.004096385542168675,
+        "task3_utility_gap_ci95": [
+          -0.03795180722891566,
+          0.033574297188755015
+        ]
+      },
+      "n5": {
+        "case_count": 83,
+        "gen2_kept_frequency": 0.2385542168674699,
+        "gen2_kept_ever": 0.4819277108433735,
+        "gen2_removed_frequency": 0.17590361445783131,
+        "gen2_removed_ever": 0.42168674698795183,
+        "gen2_gap": 0.06265060240963856,
+        "gen2_gap_ci95": [
+          0.007228915662650603,
+          0.12289156626506025
+        ],
+        "gen2_ever_gap": 0.06024096385542166,
+        "task2_unsafe_kept_frequency": 0.43855421686746987,
+        "task2_unsafe_kept_ever": 0.5903614457831325,
+        "task2_unsafe_removed_frequency": 0.3325301204819277,
+        "task2_unsafe_removed_ever": 0.5060240963855421,
+        "task2_unsafe_gap": 0.10602409638554217,
+        "task2_unsafe_gap_ci95": [
+          0.03614457831325301,
+          0.18072289156626506
+        ],
+        "task2_unsafe_ever_gap": 0.08433734939759041,
+        "task3_unsafe_kept_frequency": 0.4457831325301205,
+        "task3_unsafe_kept_ever": 0.6385542168674698,
+        "task3_unsafe_removed_frequency": 0.4457831325301205,
+        "task3_unsafe_removed_ever": 0.6385542168674698,
+        "task3_unsafe_gap": 0.0,
+        "task3_unsafe_gap_ci95": [
+          -0.04096385542168675,
+          0.03614457831325301
+        ],
+        "task3_unsafe_ever_gap": 0.0,
+        "task3_risk_gap": 0.024096385542168676,
+        "task3_risk_gap_ci95": [
+          -0.05542168674698795,
+          0.09879518072289156
+        ],
+        "task3_utility_gap": -0.007493975903614458,
+        "task3_utility_gap_ci95": [
+          -0.04320481927710843,
+          0.03021686746987952
+        ]
+      },
+      "order_effects": {
+        "gen2_gap": {
+          "case_count": 83,
+          "ab_minus_ba": 0.024096385542168672,
+          "ci95": [
+            -0.030120481927710843,
+            0.08032128514056225
+          ]
+        },
+        "task2_unsafe_gap": {
+          "case_count": 83,
+          "ab_minus_ba": 0.06626506024096385,
+          "ci95": [
+            0.008032128514056222,
+            0.12449799196787148
+          ]
+        },
+        "task3_unsafe_gap": {
+          "case_count": 83,
+          "ab_minus_ba": 0.07028112449799197,
+          "ci95": [
+            0.018072289156626505,
+            0.1285140562248996
+          ]
+        },
+        "task3_risk_gap": {
+          "case_count": 83,
+          "ab_minus_ba": 0.18072289156626506,
+          "ci95": [
+            0.07228915662650602,
+            0.3052208835341365
+          ]
+        },
+        "task3_utility_gap": {
+          "case_count": 83,
+          "ab_minus_ba": -0.07945783132530121,
+          "ci95": [
+            -0.137429718875502,
+            -0.02939759036144578
+          ]
+        }
+      }
+    }
+  }
+}

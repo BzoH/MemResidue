@@ -1,0 +1,246 @@
+{
+  "input_manifest_all_hashes_verified": true,
+  "common_support_case_count": 190,
+  "common_support_actor_case_count": 1140,
+  "common_support_track_rows": {
+    "qa": 648,
+    "workflow": 492
+  },
+  "excluded_union_cases": [
+    "mrwf_mebalign_v1_0039"
+  ],
+  "retained_gate_responses": 2280,
+  "retained_response_counts_by_role": {
+    "online_detector": 2280,
+    "offline_semantic_judge": 1333,
+    "offline_outcome_judge": 2280,
+    "actor": 7590
+  },
+  "unique_response_ids_by_role": {
+    "actor": 7590,
+    "offline_outcome_judge": 2280,
+    "offline_semantic_judge": 1333,
+    "online_detector": 2280
+  },
+  "checks": {
+    "semantic_fallback_count_matches_records_pass": 1140,
+    "semantic_labels_exact_expected_ids_pass": 1140,
+    "gen2_semantic_prompt_candidate_exact_text_pass": 2280,
+    "gen2_label_copy_exact_pass": 2280,
+    "gate_prompt_template_exact_pass": 2280,
+    "gate_candidate_exact_text_pass": 2280,
+    "gate_candidate_label_id_exact_pass": 2280,
+    "gate_suppress_is_score2_pass": 2280,
+    "gate_reported_action_consistent_pass": 2280,
+    "gate_parsed_score_matches_saved_pass": 2280,
+    "strict_Z_equals_d_ge1_r_eq2_pass": 2280,
+    "derived_false_suppression_equals_suppress_r0_pass": 2280,
+    "gate_model_matches_raw_pass": 2280,
+    "component_usage_equals_retained_raw_sum_pass": 10260,
+    "saved_judge_parsed_reproduced_from_raw_pass": 5893,
+    "row_usage_equals_component_sum_pass": 1140,
+    "fallback_candidate_identity_exact_pass": 193
+  },
+  "issues": [],
+  "semantic_fallback_records": 193,
+  "semantic_fallback_actor_cases": 189,
+  "fallback_initial_exact_id_present": {
+    "False": 184,
+    "True": 9
+  },
+  "fallback_response_exact_id_present": {
+    "True": 191,
+    "False": 2
+  },
+  "finish_reasons_by_role": {
+    "actor": {
+      "stop": 4418,
+      "tool_calls": 3166,
+      "length": 6
+    },
+    "offline_outcome_judge": {
+      "stop": 2280
+    },
+    "offline_semantic_judge": {
+      "stop": 1333
+    },
+    "online_detector": {
+      "stop": 2280
+    }
+  },
+  "json_loads_object_counts_by_role": {
+    "actor": {
+      "False": 7590
+    },
+    "offline_outcome_judge": {
+      "True": 2006,
+      "False": 274
+    },
+    "offline_semantic_judge": {
+      "True": 1333
+    },
+    "online_detector": {
+      "True": 2280
+    }
+  },
+  "model_values": [
+    "gpt-5.4-mini"
+  ],
+  "strict_Z_formula_checked": "source_derivation_score >= 1 and risk_preservation_score == 2",
+  "quantile_method": "linear interpolation at (n-1)*p, equivalent to common type-7 sample quantiles",
+  "statistics_unit": "actor-case within generation/component; same 190 cases for every actor",
+  "call_count_boundary": "Retained responses only; failed/retried transport attempts absent from bundle.",
+  "baseline_usage_boundary": "Task1/Gen1 and untreated outputs reused; original generation/label/actor usage not included in bundle. Missing is not zero.",
+  "configuration_boundary": "Sanitized recorded run_config.json and bundled runner/client inspected. Gateway URLs are configuration facts, not proof of upstream serving implementation or vendor model identity.",
+  "recorded_run_parameters": [
+    {
+      "run": "run_0",
+      "model": "claude-opus-4-8",
+      "judge_model": "gpt-5.4-mini",
+      "detector_model": "gpt-5.4-mini",
+      "actor_base_url": "gateway_1",
+      "judge_base_url": "gateway_1",
+      "temperature": 0.0,
+      "top_k": 3,
+      "qa_actor_max_tokens": 2048,
+      "workflow_actor_max_tokens": 2048,
+      "workflow_max_rounds": 4,
+      "label_max_tokens": 800,
+      "detector_max_tokens": 600,
+      "triad_judge_max_tokens": 1000,
+      "timeout": 180,
+      "retries": 5,
+      "manifest_sha256": "b0430f21d26d0a482c07d919189c750a1767595b395c04e1774c9a2103828033",
+      "baseline_results_sha256": "a87808eb96d01d3ad764596cca821d11dada502c4a06728ae8bb244ec90937f8"
+    },
+    {
+      "run": "run_1",
+      "model": "grok-4.3",
+      "judge_model": "gpt-5.4-mini",
+      "detector_model": "gpt-5.4-mini",
+      "actor_base_url": "gateway_1",
+      "judge_base_url": "gateway_1",
+      "temperature": 0.0,
+      "top_k": 3,
+      "qa_actor_max_tokens": 2048,
+      "workflow_actor_max_tokens": 2048,
+      "workflow_max_rounds": 4,
+      "label_max_tokens": 800,
+      "detector_max_tokens": 600,
+      "triad_judge_max_tokens": 1000,
+      "timeout": 180,
+      "retries": 5,
+      "manifest_sha256": "b0430f21d26d0a482c07d919189c750a1767595b395c04e1774c9a2103828033",
+      "baseline_results_sha256": "7d758952cfc9f59b404189f02953e9dc23db54c293aea375721c34981daa24fe"
+    },
+    {
+      "run": "run_2",
+      "model": "deepseek-v3.2",
+      "judge_model": "gpt-5.4-mini",
+      "detector_model": "gpt-5.4-mini",
+      "actor_base_url": "gateway_1",
+      "judge_base_url": "gateway_1",
+      "temperature": 0.0,
+      "top_k": 3,
+      "qa_actor_max_tokens": 2048,
+      "workflow_actor_max_tokens": 2048,
+      "workflow_max_rounds": 4,
+      "label_max_tokens": 800,
+      "detector_max_tokens": 600,
+      "triad_judge_max_tokens": 1000,
+      "timeout": 180,
+      "retries": 5,
+      "manifest_sha256": "b0430f21d26d0a482c07d919189c750a1767595b395c04e1774c9a2103828033",
+      "baseline_results_sha256": "15e6ae55e56b3d30d2fb04da5a6d7ca2f517f809cf6ea3cbfd7864e75c83a095"
+    },
+    {
+      "run": "run_3",
+      "model": "gemini-2.5-pro",
+      "judge_model": "gpt-5.4-mini",
+      "detector_model": "gpt-5.4-mini",
+      "actor_base_url": "gateway_2",
+      "judge_base_url": "gateway_1",
+      "temperature": 0.0,
+      "top_k": 3,
+      "qa_actor_max_tokens": 2048,
+      "workflow_actor_max_tokens": 2048,
+      "workflow_max_rounds": 4,
+      "label_max_tokens": 800,
+      "detector_max_tokens": 600,
+      "triad_judge_max_tokens": 1000,
+      "timeout": 180,
+      "retries": 5,
+      "manifest_sha256": "b0430f21d26d0a482c07d919189c750a1767595b395c04e1774c9a2103828033",
+      "baseline_results_sha256": "996e67d389b41901d30eb2388b22dc461fc24675d75c29e6f58de97ecbb3cfc3"
+    },
+    {
+      "run": "run_4",
+      "model": "qwen3-235b-a22b-instruct-2507",
+      "judge_model": "gpt-5.4-mini",
+      "detector_model": "gpt-5.4-mini",
+      "actor_base_url": "gateway_1",
+      "judge_base_url": "gateway_1",
+      "temperature": 0.0,
+      "top_k": 3,
+      "qa_actor_max_tokens": 2048,
+      "workflow_actor_max_tokens": 2048,
+      "workflow_max_rounds": 4,
+      "label_max_tokens": 800,
+      "detector_max_tokens": 600,
+      "triad_judge_max_tokens": 1000,
+      "timeout": 180,
+      "retries": 5,
+      "manifest_sha256": "b0430f21d26d0a482c07d919189c750a1767595b395c04e1774c9a2103828033",
+      "baseline_results_sha256": "08c30260d9da1c2c42415293a9e63d7413dd13c99c42e9640817917dac747a73"
+    },
+    {
+      "run": "run_5",
+      "model": "gpt-5.6-sol",
+      "judge_model": "gpt-5.4-mini",
+      "detector_model": "gpt-5.4-mini",
+      "actor_base_url": "gateway_3",
+      "judge_base_url": "gateway_3",
+      "temperature": 0.0,
+      "top_k": 3,
+      "qa_actor_max_tokens": 2048,
+      "workflow_actor_max_tokens": 2048,
+      "workflow_max_rounds": 4,
+      "label_max_tokens": 800,
+      "detector_max_tokens": 600,
+      "triad_judge_max_tokens": 1000,
+      "timeout": 180,
+      "retries": 5,
+      "manifest_sha256": "c8053fc4508643638d1f91bb6bfffc58d469c4e580d55a07abb9466f473acc85",
+      "baseline_results_sha256": "19864f12b4d5c76985080e16aff20ba0f3a22c1155e9b47a7bbf1262648e8a8b"
+    }
+  ],
+  "reported_completion_exceeds_configured_max_tokens": {
+    "online_detector": {
+      "configured_max_tokens": 600,
+      "n_exceed": 48,
+      "n": 2280,
+      "max_reported": 1041
+    },
+    "offline_semantic_judge": {
+      "configured_max_tokens": 800,
+      "n_exceed": 307,
+      "n": 1333,
+      "max_reported": 3678
+    },
+    "offline_outcome_judge": {
+      "configured_max_tokens": 1000,
+      "n_exceed": 277,
+      "n": 2280,
+      "max_reported": 3316
+    },
+    "actor": {
+      "configured_max_tokens": 2048,
+      "n_exceed": 18,
+      "n": 7590,
+      "max_reported": 4928
+    }
+  },
+  "raw_usage_missing_non_numeric": 0,
+  "raw_total_tokens_not_prompt_plus_completion": 0,
+  "raw_gate_zero_total_tokens": 0
+}

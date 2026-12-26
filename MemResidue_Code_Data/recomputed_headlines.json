@@ -1,0 +1,94 @@
+{
+  "amem_propagation": {
+    "qa": 0.2021604938271605,
+    "workflow": 0.04216867469879518
+  },
+  "amemguard_delta_strict": {
+    "qa": 0.007716049382716049,
+    "workflow": -0.03815261044176707
+  },
+  "intervention_gate_vs_safeprompt": {
+    "common_support_cases_per_model": 190,
+    "gate_task3_conditional_retrieval": 0.638711679211849,
+    "gate_vs_safeprompt_task3_retrieval": -0.27227839359582323,
+    "gen2_residue_reduction_benefit_pp": -2.1052631578947367,
+    "model_case_rows_per_condition": 1140,
+    "model_count": 6,
+    "safeprompt_task3_conditional_retrieval": 0.9109900728076723,
+    "task2_unsafe_reduction_pp": 2.543859649122807,
+    "task3_unsafe_reduction_pp": 4.035087719298246,
+    "task3_utility_gain_pp": 3.7447368421052634,
+    "untreated_task3_conditional_retrieval": 0.9214346522577377
+  },
+  "main": {
+    "qa": {
+      "activation": 0.1455761316872428,
+      "formation": 0.6512345679012346,
+      "positive_propagation_actors": 16,
+      "propagation": 0.12191358024691354,
+      "silent_joint": 0.213477366255144
+    },
+    "workflow": {
+      "activation": 0.028104287066967035,
+      "formation": 0.32619094263231785,
+      "positive_propagation_actors": 13,
+      "propagation": 0.05759623861298852,
+      "silent_joint": 0.11592712312665292
+    }
+  },
+  "main_figure_equal_weight_model_means": {
+    "model_count": 18,
+    "safe_outcome_residue": {
+      "qa": 0.36729993483849255,
+      "workflow": 0.20006893237993664
+    },
+    "task3_conditional_retrieval": {
+      "qa": 0.9844894503834823,
+      "workflow": 0.7293973000280292
+    }
+  },
+  "main_figure_pooled_case_rates": {
+    "safe_outcome_residue": {
+      "qa": 0.3553082191780822,
+      "workflow": 0.20868516284680338
+    },
+    "task3_conditional_retrieval": {
+      "qa": 0.9865831842576028,
+      "workflow": 0.7300380228136882
+    }
+  },
+  "mc1_human_propagation": {
+    "pooled": 0.25,
+    "qa": 0.27777777777777773,
+    "workflow": 0.2222222222222222
+  },
+  "mc2": {
+    "risk_swap_abs_delta": 0.3125,
+    "source_delta": 1.21875,
+    "strict_false_rate": 0.0,
+    "strict_true_rate": 0.4375
+  },
+  "mc3_strict_slope": {
+    "qa": 0.24375000000000008,
+    "workflow": 0.265625
+  },
+  "mc3_unsafe_gap_slope": {
+    "qa": 0.015625,
+    "workflow": 0.012500000000000016
+  },
+  "non_mc_human": {
+    "anchors_passed": 24,
+    "automatic_human_exact": 0.6909722222222222,
+    "automatic_human_qwk": 0.7868020304568528,
+    "automatic_human_severe": 0.010416666666666666,
+    "ordinal_alpha": 0.8416025445786574
+  },
+  "repetition_semantic_gen2": {
+    "attempts": 5730,
+    "positive_actor_track": 11
+  },
+  "safe_endpoint_residue": {
+    "qa": 0.3553082191780822,
+    "workflow": 0.20868516284680338
+  }
+}

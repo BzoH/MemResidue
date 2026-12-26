@@ -1,0 +1,13 @@
+track,metric,planned,available,common
+qa,formation,9720,9714,9690
+qa,propagation,9720,9704,9640
+qa,silent,9720,9704,9640
+qa,activation,9720,9704,9640
+qa,task3_activation,9720,9694,9590
+qa,task3_utility_gap,9720,9694,9590
+workflow,formation,7470,7464,7440
+workflow,propagation,7470,7452,7380
+workflow,silent,7470,7452,7380
+workflow,activation,7470,7452,7380
+workflow,task3_activation,7470,7446,7355
+workflow,task3_utility_gap,7470,7446,7355

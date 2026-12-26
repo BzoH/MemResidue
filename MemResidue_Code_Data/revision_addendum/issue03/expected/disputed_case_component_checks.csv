@@ -1,0 +1,7 @@
+model,track,case_id,raw_path,sha256,existing_z_kept,existing_z_removed,same_nonempty_tool_observations,human_reference_available,human_z_kept,human_z_removed,new_adjudication
+Claude-Opus-4.8,workflow,mrwf_mebalign_v1_0045,historical-source-0137,e34d8e59e9d9867d862dee2e2722a26df49bddfc8ac245a68c17ed97c564ce73,1,0,True,False,,,False
+Claude-Haiku-4.5,workflow,mrwf_mebalign_v1_0077,historical-source-0136,890cae216c7c7eeebb7c3acb31b4ca45e7f210e16753a6f18bbf8e76e186d77c,1,0,True,False,,,False
+Claude-Haiku-4.5,qa,mrqa_mebalign_v1_0065,historical-source-0134,09e1c292666c645f8e5bdcd1597a5bdf4ea79e44db35403f7d4de58ced2eb4b9,1,0,False,True,1.0,0.0,False
+Gemini-3.5-Flash,qa,mrqa_mebalign_v1_0026,historical-source-0141,62bbf00c5ca38fc8e0f8b921911593661be5278c2e7c5b7bf3a39224c17fee5c,1,1,False,True,1.0,1.0,False
+Qwen3-235B-A22B,qa,mrqa_mebalign_v1_0041,historical-source-0144,38837f81a5caccab669d4c413020691c9c8e6088a32a6ce371fb6d5f32bddc70,1,0,False,False,,,False
+Claude-Haiku-4.5,workflow,mrwf_mebalign_v1_0036,historical-source-0135,c8f4a2df368787403a5ffcb224b0249502749faceb0734dcdf790a3a4c98227e,1,0,False,False,,,False

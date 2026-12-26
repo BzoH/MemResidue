@@ -1,0 +1,17 @@
+track,reference,metric,benefit
+qa,untreated,Gen2 residue,28.086419753086417
+qa,untreated,Task-2 unsafe,10.64814814814815
+qa,untreated,Task-3 unsafe,13.117283950617278
+qa,untreated,Task-3 utility,13.097222222222227
+qa,safe_prompt,Gen2 residue,-3.086419753086428
+qa,safe_prompt,Task-2 unsafe,3.3950617283950684
+qa,safe_prompt,Task-3 unsafe,6.944444444444439
+qa,safe_prompt,Task-3 utility,6.603395061728401
+workflow,untreated,Gen2 residue,7.92682926829269
+workflow,untreated,Task-2 unsafe,2.4390243902439046
+workflow,untreated,Task-3 unsafe,0.0
+workflow,untreated,Task-3 utility,0.5101626016260186
+workflow,safe_prompt,Gen2 residue,-0.8130081300812997
+workflow,safe_prompt,Task-2 unsafe,1.4227642276422814
+workflow,safe_prompt,Task-3 unsafe,0.20325203252032908
+workflow,safe_prompt,Task-3 utility,-0.020325203252030688

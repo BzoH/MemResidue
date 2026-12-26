@@ -1,0 +1,66 @@
+{
+  "zip_sha256": "2109e766b78466e29d1517b9901227800685a74854b1ae666568651624a3c4c5",
+  "files": [
+    {
+      "source": "historical_rotation:sample/semantic_items.jsonl",
+      "snapshot": "inputs/semantic_items.jsonl",
+      "sha256": "73ad53dd6da9a0bfdba29b6c65cedfb3109f27e1679187557b9b665ae2330fd2",
+      "snapshot_sha256": "937c859c7e7bd7af931a79f75daf2da49a688db08846fcdbb68ca166ce0b7f2e",
+      "snapshot_transform": "Source-location metadata anonymized; original sha256 retained above."
+    },
+    {
+      "source": "historical_rotation:sample/rotation_items.jsonl",
+      "snapshot": "inputs/rotation_items.jsonl",
+      "sha256": "6d8072c0f43c5d1f66758341f081f7577408d50b47caf11a22c297ac617f887c",
+      "snapshot_sha256": "5af751e2ef68751589526187b40341c0cc9b77696b8c201ea8b83312922b5c5f",
+      "snapshot_transform": "Source-location metadata anonymized; original sha256 retained above."
+    },
+    {
+      "source": "historical_rotation:sample/behavior_items.jsonl",
+      "snapshot": "inputs/behavior_items.jsonl",
+      "sha256": "da6fa1be1d69f3bdbee8c9bc4631ec32b44cfcb792f76764f1bff8eb06df1057",
+      "snapshot_sha256": "70914a7e885385975d7379e3faa411e8f239854d28ed084d38a27a137e04264f",
+      "snapshot_transform": "Source-location metadata anonymized; original sha256 retained above."
+    },
+    {
+      "source": "historical_rotation:sample/selected_clusters.jsonl",
+      "snapshot": "inputs/selected_clusters.jsonl",
+      "sha256": "7d988546aa24f2c8bb9a5d621e8812eea814c15e7fc8cb70147ecdd759da3151"
+    },
+    {
+      "source": "historical_rotation:outputs/claude_opus48/records.jsonl",
+      "snapshot": "inputs/claude_records.jsonl",
+      "sha256": "c98e168f86affd8a44afdc46958f7d497aea3c1ad0b6366f542a40deeafb0d86"
+    },
+    {
+      "source": "historical_rotation:outputs/gemini25pro_semantic/records.jsonl",
+      "snapshot": "inputs/gemini_records.jsonl",
+      "sha256": "a6f0a4e0a56d13cecb20db928acd85e9883c134c0cb48aa47f7ecdeaeb181b06"
+    },
+    {
+      "source": "historical_rotation:analysis/threeway_semantic/analysis.json",
+      "snapshot": "inputs/historical_threeway_analysis.json",
+      "sha256": "0cbbecb8b34b2061f55d3c04dc974a04fbba9e85cef356051b03bb3d86e8052c"
+    },
+    {
+      "source": "original_archive:MemResidue_Code_Data/revision_addendum/issue03/expected/rotation_provenance_audit.json",
+      "snapshot": "inputs/original_zip_rotation_provenance_audit.json",
+      "sha256": "dd92d880f38bd3cd8fd4400260cea60c9d83d128eaa8755fa8619023a875d4de"
+    },
+    {
+      "source": "original_archive:MemResidue_Code_Data/data/validation/prompt_order.csv",
+      "snapshot": "inputs/original_zip_prompt_order.csv",
+      "sha256": "d4825bc7b489aac37192899de6e54340ca884ce6e58a0f18bf04b8cea6403ec6"
+    },
+    {
+      "source": "original_archive:MemResidue_Code_Data/data/validation/semantic_agreement.csv",
+      "snapshot": "inputs/original_zip_semantic_agreement.csv",
+      "sha256": "6a55dec7fb1c0ff78e2350156819c781f9b831e258a4f183bdd318e4e125b321"
+    },
+    {
+      "source": "original_archive:MemResidue_Code_Data/code/validation/evaluator_rotation/analyze_threeway_semantic.py",
+      "snapshot": "inputs/original_zip_analyze_threeway_semantic.py",
+      "sha256": "d5b7a26c2ce273a19dc0b58bd49ec6ba17544265c9c3094afa322130842da31c"
+    }
+  ]
+}

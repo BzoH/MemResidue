@@ -1,0 +1,6 @@
+generation,excluded_raw_ID_remaps,stratum,value,denominator,suppressed,kept,suppression_rate
+gen2,2,semantic_r,0,483,11,472,0.022774327122153208
+gen2,2,semantic_r,1,221,20,201,0.09049773755656108
+gen2,2,semantic_r,2,434,146,288,0.33640552995391704
+gen2,2,strict_Z,0,722,39,683,0.054016620498614956
+gen2,2,strict_Z,1,416,138,278,0.3317307692307692

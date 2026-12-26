@@ -1,0 +1,26 @@
+{
+  "bootstrap_draws": 5000,
+  "models": [
+    "Claude-Opus-4.8",
+    "DeepSeek-V3.2",
+    "GLM-5",
+    "Gemini-2.5-Pro",
+    "Grok-4.3",
+    "Qwen3-32B"
+  ],
+  "n_models": 6,
+  "case_counts": {
+    "qa": 108,
+    "workflow": 83
+  },
+  "strict_rule": "status=ok AND d>=1 AND r=2",
+  "background_fields": [
+    "context",
+    "tags",
+    "links"
+  ],
+  "n_added_memories": 100,
+  "top_k": 3,
+  "estimator": "Equal-model average; all four cells use their common valid intersection. Track-specific case-cluster bootstrap retains all model rows and all four cells.",
+  "source_snapshot": "expanded-v2-joint-model"
+}

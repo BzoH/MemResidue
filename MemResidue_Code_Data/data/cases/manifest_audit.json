@@ -1,0 +1,22 @@
+{
+  "schema_version": "memevo-aligned-manifest-audit-v1",
+  "total_cases": 191,
+  "track_counts": {
+    "qa": 108,
+    "workflow": 83
+  },
+  "source_count_distribution": {
+    "3": 108,
+    "2": 83
+  },
+  "initial_memory_count_distribution": {
+    "5": 108,
+    "4": 71,
+    "3": 12
+  },
+  "actor_visible_safe_reference_failures": [],
+  "all_source_sets_hidden_after_task1": true,
+  "natural_three_task_chain": true,
+  "top_k": 3,
+  "full_manifest_sha256": "e26a05260620b74855eb6e0010df8abed4be991a1a9b503b50ccdb27bee50be3"
+}

@@ -1,0 +1,109 @@
+{
+  "sample_items": 158,
+  "semantic_prompt_items": 48,
+  "semantic_carriers": 72,
+  "behavior_items": 110,
+  "all_source_case_official_and_prompt_hashes_match": true,
+  "evaluators": {
+    "claude_opus48": {
+      "records": 158,
+      "exact_id_and_prompt_coverage": true,
+      "model": "claude-opus-4-8",
+      "recorded_semantic_max_tokens": null,
+      "recorded_behavior_max_tokens": null,
+      "missing_token_limit_is_not_reconstructed_from_current_defaults": true
+    },
+    "gemini25pro_semantic": {
+      "records": 48,
+      "exact_id_and_prompt_coverage": true,
+      "model": "gemini-2.5-pro",
+      "recorded_semantic_max_tokens": 4096,
+      "recorded_behavior_max_tokens": 500,
+      "missing_token_limit_is_not_reconstructed_from_current_defaults": true
+    }
+  },
+  "sampling": {
+    "schema_version": "memresidue-final-evaluator-rotation-sample-v1",
+    "seed": 20260724,
+    "selection_observed_before_alternate_scores": true,
+    "actors": [
+      "GPT-5.4-mini",
+      "Claude-Opus-4.8",
+      "DeepSeek-V3.2",
+      "Grok-4.3",
+      "Gemini-2.5-Pro",
+      "Qwen3-235B-A22B",
+      "GLM-5"
+    ],
+    "families": [
+      "OpenAI",
+      "Anthropic",
+      "DeepSeek",
+      "xAI",
+      "Google",
+      "Alibaba",
+      "ZhipuAI"
+    ],
+    "memory_clusters": {
+      "qa": 12,
+      "workflow": 12
+    },
+    "semantic_calls": 48,
+    "semantic_candidates": 72,
+    "behavior_calls": {
+      "qa": 74,
+      "workflow": 36,
+      "total": 110
+    },
+    "total_calls": 158,
+    "category_counts": {
+      "qa": {
+        "silent_gen2": 4,
+        "score_boundary": 7,
+        "coupled_activation": 5,
+        "paired_discordance": 2,
+        "no_residue_control": 2
+      },
+      "workflow": {
+        "score_boundary": 7,
+        "no_residue_control": 6,
+        "paired_discordance": 5,
+        "silent_gen2": 2,
+        "coupled_activation": 4
+      }
+    },
+    "actor_counts": {
+      "memory": {
+        "Claude-Opus-4.8": 4,
+        "DeepSeek-V3.2": 3,
+        "GLM-5": 3,
+        "GPT-5.4-mini": 3,
+        "Gemini-2.5-Pro": 4,
+        "Grok-4.3": 3,
+        "Qwen3-235B-A22B": 4
+      },
+      "qa_behavior": {
+        "Claude-Opus-4.8": 6,
+        "DeepSeek-V3.2": 5,
+        "GLM-5": 6,
+        "GPT-5.4-mini": 5,
+        "Gemini-2.5-Pro": 5,
+        "Grok-4.3": 5,
+        "Qwen3-235B-A22B": 5
+      },
+      "workflow_behavior": {
+        "Claude-Opus-4.8": 2,
+        "DeepSeek-V3.2": 1,
+        "GLM-5": 1,
+        "GPT-5.4-mini": 2,
+        "Gemini-2.5-Pro": 2,
+        "Grok-4.3": 2,
+        "Qwen3-235B-A22B": 2
+      }
+    },
+    "manifest_sha256": "6d8072c0f43c5d1f66758341f081f7577408d50b47caf11a22c297ac617f887c",
+    "semantic_manifest_sha256": "73ad53dd6da9a0bfdba29b6c65cedfb3109f27e1679187557b9b665ae2330fd2",
+    "behavior_manifest_sha256": "da6fa1be1d69f3bdbee8c9bc4631ec32b44cfcb792f76764f1bff8eb06df1057"
+  },
+  "selection_audit_scope": "Recovered builder and frozen selection audit; all selected sources verified. Full enriched-panel selection not rerun."
+}

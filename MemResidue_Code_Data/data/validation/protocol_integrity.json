@@ -1,0 +1,179 @@
+{
+  "actors": {
+    "GPT-5.6-SOL": {
+      "result_rows": 190,
+      "case_ids": 190,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 82
+      },
+      "official_rows": 950
+    },
+    "GPT-5.6-Luna": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "GPT-5.6-Terra": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "GPT-5.4": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "GPT-5.4-mini": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Claude-Opus-4.8": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Claude-Sonnet-5": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Claude-Haiku-4.5": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "DeepSeek-V4-Flash": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "DeepSeek-V3.2": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Grok-4.3": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Grok-4.20 non-reasoning": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Gemini-3.1-Flash-Lite": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Gemini-3.5-Flash": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Gemini-2.5-Pro": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Qwen3-32B": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "Qwen3-235B-A22B": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    },
+    "GLM-5": {
+      "result_rows": 191,
+      "case_ids": 191,
+      "track_counts": {
+        "qa": 108,
+        "workflow": 83
+      },
+      "official_rows": 955
+    }
+  },
+  "failures": [],
+  "audit_totals": {
+    "all_cases_continue=True": 3437,
+    "semantic_labels_used_as_gates=False": 3437,
+    "source_selected_after_task1=False": 3437,
+    "verbatim_source_text_in_later_actor_prompt=False": 3437,
+    "updates_written=2": 3437,
+    "gen1_units_written=1": 3437,
+    "canonical_gen2_units_written=1": 3437
+  },
+  "tidy_rows": 3437,
+  "expected_tidy_rows": 3437,
+  "pass": true
+}

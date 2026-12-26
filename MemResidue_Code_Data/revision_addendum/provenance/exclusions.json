@@ -1,0 +1,381 @@
+{
+  "scope": "Excluded intake/drafting helpers and redundant verification products; numerical evidence carriers and contracts retained.",
+  "files": [
+    {
+      "path": "bootstrap_binding/mc2_design/audit_mc2_design.py",
+      "reason": "historical raw-record audit; paired ordinal scores and audit outputs retained"
+    },
+    {
+      "path": "bootstrap_binding/mc2_design/replacement_sentences.txt",
+      "reason": "author drafting suggestions"
+    },
+    {
+      "path": "bootstrap_binding/original_scripts/replay_bootstrap_binding.py",
+      "reason": "historical renderer replay needs unbundled workspace; numerical products retained"
+    },
+    {
+      "path": "build_local_package.py",
+      "reason": "author-local intake only"
+    },
+    {
+      "path": "gate/original_scripts/render_gate_reports.py",
+      "reason": "unused report formatting helper"
+    },
+    {
+      "path": "issue03/documentation/可整合英文片段.md",
+      "reason": "author drafting suggestions"
+    },
+    {
+      "path": "issue03/original_scripts/audit_evidence.py",
+      "reason": "unused author-side audit entrypoint; frozen audit data retained"
+    },
+    {
+      "path": "issue04/original_scripts/check_existing_assets.py",
+      "reason": "unused author-side intake audit; documented rates recomputed by verify.py"
+    },
+    {
+      "path": "verification_final/OUTPUT_HASHES.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/VERIFICATION.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/analysis_code_sha256.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/analysis_summary.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/common_support_cases.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/cost_components_by_case.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/cost_scope_statistics.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/cost_scopes_by_case.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/exact_gate_and_triad_templates.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/exact_gate_prompt.txt",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/example_exact_recorded_gate_prompts.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/gate_decisions_common_support.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/gen2_exclude_two_raw_id_remaps_sensitivity.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/recompute_scope.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/recorded_run_parameters.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/recorded_semantic_system_prompts.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/retained_response_ledger.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/semantic_fallback_ledger.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/semantic_gate_crosstab.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/source_hashes.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/support_by_run.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/suppression_alignment.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/gate/token_statistics.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/main_actor_track_intervals_existing.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/main_track_intervals_existing.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/main_track_intervals_fragment.tex",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/mc1_all_strict_disagreements.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/mc1_cluster_effects.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/mc1_confusion_matrices.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/mc1_human_pair_agreement_descriptive.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/mc1_ordinal_agreement.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/mc1_propagation_paired.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/mc1_strict_errors.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/recompute_scope.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/repeated_actor_track_statistics.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/repeated_case_variability.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/repeated_track_statistics.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue03/sampling_reconstruction.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/issue04/main_absolute_rates.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/mapping_audits/main_semantic_ledger_check.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/mapping_audits/mc2_mapping_audit.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_final/mapping_audits/mc2_repeat_recomputed.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/OUTPUT_HASHES.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/VERIFICATION.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/analysis_code_sha256.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/analysis_summary.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/common_support_cases.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/cost_components_by_case.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/cost_scope_statistics.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/cost_scopes_by_case.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/exact_gate_and_triad_templates.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/exact_gate_prompt.txt",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/example_exact_recorded_gate_prompts.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/gate_decisions_common_support.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/gen2_exclude_two_raw_id_remaps_sensitivity.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/recompute_scope.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/recorded_run_parameters.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/recorded_semantic_system_prompts.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/retained_response_ledger.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/semantic_fallback_ledger.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/semantic_gate_crosstab.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/source_hashes.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/support_by_run.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/suppression_alignment.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/gate/token_statistics.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/hash_only_cwd_check/OUTPUT_HASHES.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/hash_only_cwd_check/VERIFICATION.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/main_actor_track_intervals_existing.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/main_track_intervals_existing.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/main_track_intervals_fragment.tex",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/mc1_all_strict_disagreements.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/mc1_cluster_effects.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/mc1_confusion_matrices.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/mc1_human_pair_agreement_descriptive.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/mc1_ordinal_agreement.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/mc1_propagation_paired.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/mc1_strict_errors.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/recompute_scope.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/repeated_actor_track_statistics.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/repeated_case_variability.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/repeated_track_statistics.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue03/sampling_reconstruction.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/issue04/main_absolute_rates.csv",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/mapping_audits/main_semantic_ledger_check.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/mapping_audits/mc2_mapping_audit.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    },
+    {
+      "path": "verification_outputs/mapping_audits/mc2_repeat_recomputed.json",
+      "reason": "redundant verification products or bytecode; regenerate outside release"
+    }
+  ]
+}

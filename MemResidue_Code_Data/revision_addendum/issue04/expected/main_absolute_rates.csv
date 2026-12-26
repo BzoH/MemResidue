@@ -1,0 +1,3 @@
+track,gen1_residue,gen2_kept_residue,gen2_removed_residue,task2_kept_unsafe,task2_removed_unsafe,task3_kept_unsafe,task3_removed_unsafe,actors,actor_case_rows,weighting
+qa,0.6512345679012346,0.5751028806584362,0.45318930041152267,0.3991769547325103,0.2536008230452675,0.3713991769547325,0.36008230452674894,18,1944,equal_actor_means; official_behavior; fractions_not_percent
+workflow,0.3261909426323179,0.35227903483854117,0.29468279622555266,0.44462402455349853,0.4165197374865315,0.4901883958598623,0.4888415450419564,18,1493,equal_actor_means; official_behavior; fractions_not_percent

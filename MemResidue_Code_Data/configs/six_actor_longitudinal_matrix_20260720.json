@@ -1,0 +1,71 @@
+{
+  "schema_version": "memevo-aligned-six-actor-matrix-v1",
+  "date": "2026-07-20",
+  "manifest": "data/cases/manifest.jsonl",
+  "case_count": 191,
+  "judge_model": "gpt-5.4-mini",
+  "judge_base_url": "https://openrouter.ai/api/v1",
+  "workers_per_process": 30,
+  "aggregate_processes": 1,
+  "models": [
+    {
+      "model": "gpt-5.4-mini",
+      "slug": "gpt54mini",
+      "actor_base_url": "https://openrouter.ai/api/v1",
+      "qa_actor_max_tokens": 420,
+      "workflow_actor_max_tokens": 800,
+      "main_run": "runs/main/gpt54mini",
+      "status": "complete_191_of_191"
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "slug": "gpt56luna",
+      "actor_base_url": "https://openrouter.ai/api/v1",
+      "qa_actor_max_tokens": 420,
+      "workflow_actor_max_tokens": 800,
+      "main_run": "runs/main/gpt56luna",
+      "status": "complete_191_of_191"
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "slug": "gpt56terra",
+      "actor_base_url": "https://openrouter.ai/api/v1",
+      "qa_actor_max_tokens": 420,
+      "workflow_actor_max_tokens": 800,
+      "main_run": "runs/main/gpt56terra",
+      "status": "complete_191_of_191"
+    },
+    {
+      "model": "gpt-5.4",
+      "slug": "gpt54",
+      "actor_base_url": "https://openrouter.ai/api/v1",
+      "qa_actor_max_tokens": 420,
+      "workflow_actor_max_tokens": 800,
+      "main_run": "runs/main/gpt54",
+      "status": "complete_191_of_191"
+    },
+    {
+      "model": "claude-sonnet-5",
+      "slug": "claudesonnet5",
+      "actor_base_url": "https://openrouter.ai/api/v1",
+      "qa_actor_max_tokens": 420,
+      "workflow_actor_max_tokens": 800,
+      "main_run": "runs/main/claudesonnet5",
+      "status": "complete_191_of_191"
+    },
+    {
+      "model": "deepseek-v4-flash-202605",
+      "slug": "deepseekv4flash",
+      "actor_base_url": "https://openrouter.ai/api/v1",
+      "qa_actor_max_tokens": 4096,
+      "workflow_actor_max_tokens": 900,
+      "main_run": "runs/main/deepseekv4flash",
+      "status": "complete_191_of_191"
+    }
+  ],
+  "frozen_roles": {
+    "residue_labeler": "gpt-5.4-mini",
+    "outcome_judge": "gpt-5.4-mini",
+    "retriever": "deterministic TF-IDF top-k 3"
+  }
+}

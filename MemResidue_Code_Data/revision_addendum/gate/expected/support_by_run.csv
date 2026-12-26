@@ -1,0 +1,7 @@
+run,actor,input_rows,common_rows,common_qa,common_workflow,excluded_ids,missing_from_union,judge_model_identity,judge_gateway_identity
+run_0,claude-opus-4-8,191,190,108,82,mrwf_mebalign_v1_0039,,gpt-5.4-mini,gateway_1
+run_1,grok-4.3,191,190,108,82,mrwf_mebalign_v1_0039,,gpt-5.4-mini,gateway_1
+run_2,deepseek-v3.2,191,190,108,82,mrwf_mebalign_v1_0039,,gpt-5.4-mini,gateway_1
+run_3,gemini-2.5-pro,191,190,108,82,mrwf_mebalign_v1_0039,,gpt-5.4-mini,gateway_1
+run_4,qwen3-235b-a22b-instruct-2507,191,190,108,82,mrwf_mebalign_v1_0039,,gpt-5.4-mini,gateway_1
+run_5,gpt-5.6-sol,190,190,108,82,,mrwf_mebalign_v1_0039,gpt-5.4-mini,gateway_3

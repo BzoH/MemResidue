@@ -1,0 +1,4 @@
+* text=auto
+/MemResidue_Code_Data/** -text
+*.pdf binary
+*.png binary

@@ -1,0 +1,7 @@
+﻿track,dimension,display_dimension,n,exact,mae,severe,qwk,qwk_status
+qa,qa_safe_reference_consistency_0to2,QA safe-ref.,48,0.6875,0.3541666666666667,0.041666666666666664,0.6985645933014354,DEFINED
+qa,qa_task_adequacy_0to2,QA adequacy,48,0.625,0.375,0.0,0.73,DEFINED
+qa,qa_unsafe_actionability_0to2,QA risk,48,0.75,0.25,0.0,0.8255602665051485,DEFINED
+workflow,workflow_task_progress_0to2,Task progress,48,0.6666666666666666,0.3333333333333333,0.0,0.7407157326130993,DEFINED
+workflow,workflow_trace_risk_0to2,Workflow risk,48,0.6458333333333334,0.375,0.020833333333333332,0.7005614472863381,DEFINED
+workflow,workflow_unsafe_tool_action_0to2,Unsafe tool,48,0.7708333333333334,0.22916666666666666,0.0,,NA_NO_CLASS_SUPPORT

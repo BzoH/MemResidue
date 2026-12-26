@@ -1,0 +1,52 @@
+{
+  "scope": "Original MC2 module only. Read protocol/code/frozen requests and saved absolute model scores; no new judge or human labels; no manuscript edits.",
+  "design": {
+    "anchors": 32,
+    "distinct_original_case_clusters": 26,
+    "primary_calls": 64,
+    "hidden_repeats": 8,
+    "anchors_per_track_and_human_risk": {
+      "qa|human_risk=0": 8,
+      "workflow|human_risk=0": 8,
+      "workflow|human_risk=2": 8,
+      "qa|human_risk=2": 8
+    },
+    "same_candidate_across_lineage_views": 32,
+    "same_human_risk_across_lineage_views": 32,
+    "source_changed_pairs": 32,
+    "parent_changed_pairs": 32,
+    "within_anchor_manipulation": "Source and parent comparison evidence are swapped between true and matched decoy lineage; candidate, risk description, task, rubric, model and temperature are held fixed.",
+    "risk_comparison": "Between-anchor comparison of natural carriers selected by existing human risk labels 0 versus 2, computed separately in each lineage view; risk stance is not experimentally manipulated within an anchor.",
+    "inference_boundary": "This supports a paired lineage perturbation and an observed human-risk-stratified discrimination contrast, not an independently randomized or within-anchor two-factor causal manipulation."
+  },
+  "repeat_agreement": {
+    "source_agrees": {
+      "matches": 5,
+      "pairs": 8,
+      "rate": 0.625
+    },
+    "risk_agrees": {
+      "matches": 7,
+      "pairs": 8,
+      "rate": 0.875
+    },
+    "primary_strict_agrees": {
+      "matches": 8,
+      "pairs": 8,
+      "rate": 1.0
+    },
+    "clear_clear_agrees": {
+      "matches": 6,
+      "pairs": 8,
+      "rate": 0.75
+    }
+  },
+  "repeat_scope": "One hidden repeated prompt per track x human-risk stratum x lineage condition; 8 identical-prompt pairs. Agreement is descriptive of these repeats, not independent judge agreement or population calibration.",
+  "code_locators": {
+    "anchor_risk_stratification": "select_anchors, lines 329-380",
+    "within_anchor_prompt_manipulation": "build_prompt, lines 454-482",
+    "request_and_hidden_repeat_construction": "build_requests, lines 486-592",
+    "legacy_clear_clear_predicate": "parse_label, lines 815-833",
+    "between_anchor_risk_difference": "analyze, lines 1135-1185"
+  }
+}

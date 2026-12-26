@@ -1,0 +1,43 @@
+{
+  "table2_vs_original_max_abs": 4.97990537695614e-13,
+  "case_recomputed_vs_actor_csv_bootstrap_max_abs": 5.551115123125783e-17,
+  "actor_bootstrap_replay_vs_original_max_abs": 7.28583859910259e-17,
+  "actor_bootstrap_replay_vs_table2_max_abs": 4.979627821199983e-13,
+  "safe_ci_replay_max_abs": 5.551115123125783e-17,
+  "safe_actor_case_reconstruction_max_abs": 8.326672684688674e-17,
+  "retrieval_ci_replay_max_abs": 2.220446049250313e-16,
+  "current_equals_historical_pdf_bytes": true,
+  "rerender_equals_pdf_bytes": false,
+  "raster_144dpi_same_dimensions": true,
+  "raster_144dpi_exact_pixels": true,
+  "raster_144dpi_differing_channels": 0,
+  "pdf_page_contents_exact": true,
+  "pdf_text_exact": true,
+  "original_pdf_metadata": {
+    "format": "PDF 1.4",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "Matplotlib v3.10.8, https://matplotlib.org",
+    "producer": "Matplotlib pdf backend v3.10.8",
+    "creationDate": "D:20260729045142Z",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "rerender_pdf_metadata": {
+    "format": "PDF 1.4",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "Matplotlib v3.10.8, https://matplotlib.org",
+    "producer": "Matplotlib pdf backend v3.10.8",
+    "creationDate": "D:20260926072024Z",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "pdf_bytes_equal_after_only_creation_date_substitution": true
+}

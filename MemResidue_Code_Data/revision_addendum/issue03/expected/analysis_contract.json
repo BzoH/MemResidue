@@ -1,0 +1,13 @@
+{
+  "seed": 20260926,
+  "bootstrap_draws": 10000,
+  "interval": "percentile 2.5/97.5; fixed empirical support; undefined ratio draws counted separately",
+  "mc1_unit": "actor-case cluster with three carriers; pooled resampling stratified by track",
+  "repeat_unit": "per-actor case with 5 attempts; cross-actor summaries jointly resample shared base cases",
+  "repeats_scope": "fixed original parents, not independent full histories",
+  "no_new_model_or_human_data": true,
+  "no_label_changes": true,
+  "new_analyses": "MC1 stratified errors; paired human-automatic effect differences; repeat within-case variability and order comparisons",
+  "existing_intervals": "copied and identified separately; original CI never silently replaced",
+  "inference_scope": "descriptive of selected panels; no p-values or population-wide unbiasedness claim"
+}

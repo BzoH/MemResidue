@@ -1,0 +1,28 @@
+{
+  "schema_version": "memevo-aligned-repeated-transition-matrix-v1",
+  "date": "2026-07-20",
+  "models": [
+    "gpt-5.4-mini",
+    "gpt-5.6-luna",
+    "gpt-5.6-terra",
+    "gpt-5.4",
+    "claude-sonnet-5",
+    "deepseek-v4-flash-202605"
+  ],
+  "attempts": 5,
+  "arm_schedule": ["AB", "BA", "AB", "BA", "AB"],
+  "repeat_scope": ["Task-2 Gen1 kept/removed transition", "Task-3 Gen2 kept/removed transition"],
+  "repeat_semantics": "Each attempt independently replays both source-hidden frozen states. Repeated Task-2 outputs are labeled but do not feed Task 3; Task 3 always uses the model-specific canonical Gen2 from the main run.",
+  "analysis_unit": "base case or source cluster",
+  "judge_model": "gpt-5.4-mini",
+  "judge_rotation": false,
+  "writer_rotation": false,
+  "execution_status": {
+    "gpt-5.4-mini": "complete_955_of_955",
+    "gpt-5.6-luna": "complete_955_of_955",
+    "gpt-5.6-terra": "complete_955_of_955",
+    "gpt-5.4": "complete_955_of_955",
+    "claude-sonnet-5": "complete_955_of_955",
+    "deepseek-v4-flash-202605": "complete_955_of_955"
+  }
+}

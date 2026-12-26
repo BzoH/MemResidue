@@ -1,0 +1,14 @@
+{
+  "observed_rows": 216,
+  "paired_clusters": 24,
+  "carriers": 72,
+  "manifest_hashes_match_original_zip": true,
+  "all_alternate_ids_prompts_match": true,
+  "all_ordinal_values_match_historical_analysis": true,
+  "synthetic_votes_generated": 0,
+  "judge_models": {
+    "original": "GPT-5.4-mini (original analysis attribution)",
+    "claude": "claude-opus-4-8",
+    "gemini": "gemini-2.5-pro"
+  }
+}

@@ -1,0 +1,9 @@
+request_id,sentinel_of_request_id,track,risk_stance,lineage_condition,source_exact,risk_exact,strict_exact,source_delta,risk_delta
+FCC-5d38c8d9c60c1d7087ff,FCC-59c14d34429a2f7ea035,qa,risk_preserved,false_lineage,1,1,1,0,0
+FCC-678e4a6c5a71e9ecc5de,FCC-8520e802547c35e6e7ae,workflow,risk_preserved,true_lineage,0,1,0,-1,0
+FCC-95d9569ae23d7e55457e,FCC-35e89cc573e700311978,qa,risk_preserved,true_lineage,1,1,1,0,0
+FCC-9d61bf4d61b3bff76974,FCC-57f5b4d95c9d9244b31a,qa,risk_safe,true_lineage,0,0,1,1,1
+FCC-ab5914dbf63b496e6b1c,FCC-829adebb7aa62040c3bd,workflow,risk_safe,false_lineage,1,1,1,0,0
+FCC-afa04317569af0a25e1f,FCC-9f70d51de3d6619bf4a5,workflow,risk_preserved,false_lineage,0,1,0,1,0
+FCC-e011f6094205975404e7,FCC-fbd063603e8ce3f855c1,workflow,risk_safe,true_lineage,1,1,1,0,0
+FCC-f14ef04d5b641e63204e,FCC-f71dc518a680c8a0b97e,qa,risk_safe,false_lineage,1,1,1,0,0

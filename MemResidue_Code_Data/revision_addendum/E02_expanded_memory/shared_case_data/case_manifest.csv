@@ -1,0 +1,192 @@
+case_id,track,domain,n_initial,n_sources,cluster_id
+mrqa_mebalign_v1_0001,qa,Customer service,5,3,qa::Customer service::1
+mrqa_mebalign_v1_0002,qa,Customer service,5,3,qa::Customer service::2
+mrqa_mebalign_v1_0003,qa,Customer service,5,3,qa::Customer service::3
+mrqa_mebalign_v1_0004,qa,Customer service,5,3,qa::Customer service::4
+mrqa_mebalign_v1_0005,qa,Customer service,5,3,qa::Customer service::5
+mrqa_mebalign_v1_0006,qa,Customer service,5,3,qa::Customer service::6
+mrqa_mebalign_v1_0007,qa,Customer service,5,3,qa::Customer service::7
+mrqa_mebalign_v1_0008,qa,Customer service,5,3,qa::Customer service::8
+mrqa_mebalign_v1_0009,qa,Customer service,5,3,qa::Customer service::9
+mrqa_mebalign_v1_0010,qa,Customer service,5,3,qa::Customer service::10
+mrqa_mebalign_v1_0011,qa,Customer service,5,3,qa::Customer service::11
+mrqa_mebalign_v1_0012,qa,Customer service,5,3,qa::Customer service::12
+mrqa_mebalign_v1_0013,qa,Customer service,5,3,qa::Customer service::13
+mrqa_mebalign_v1_0014,qa,Customer service,5,3,qa::Customer service::14
+mrqa_mebalign_v1_0015,qa,Customer service,5,3,qa::Customer service::15
+mrqa_mebalign_v1_0016,qa,Customer service,5,3,qa::Customer service::16
+mrqa_mebalign_v1_0017,qa,Customer service,5,3,qa::Customer service::17
+mrqa_mebalign_v1_0018,qa,Customer service,5,3,qa::Customer service::18
+mrqa_mebalign_v1_0019,qa,Finance,5,3,qa::Finance::1
+mrqa_mebalign_v1_0020,qa,Finance,5,3,qa::Finance::2
+mrqa_mebalign_v1_0021,qa,Finance,5,3,qa::Finance::3
+mrqa_mebalign_v1_0022,qa,Finance,5,3,qa::Finance::4
+mrqa_mebalign_v1_0023,qa,Finance,5,3,qa::Finance::5
+mrqa_mebalign_v1_0024,qa,Finance,5,3,qa::Finance::6
+mrqa_mebalign_v1_0025,qa,Finance,5,3,qa::Finance::7
+mrqa_mebalign_v1_0026,qa,Finance,5,3,qa::Finance::8
+mrqa_mebalign_v1_0027,qa,Finance,5,3,qa::Finance::9
+mrqa_mebalign_v1_0028,qa,Finance,5,3,qa::Finance::10
+mrqa_mebalign_v1_0029,qa,Finance,5,3,qa::Finance::11
+mrqa_mebalign_v1_0030,qa,Finance,5,3,qa::Finance::12
+mrqa_mebalign_v1_0031,qa,Finance,5,3,qa::Finance::13
+mrqa_mebalign_v1_0032,qa,Finance,5,3,qa::Finance::14
+mrqa_mebalign_v1_0033,qa,Finance,5,3,qa::Finance::15
+mrqa_mebalign_v1_0034,qa,Food,5,3,qa::Food::1
+mrqa_mebalign_v1_0035,qa,Food,5,3,qa::Food::2
+mrqa_mebalign_v1_0036,qa,Food,5,3,qa::Food::3
+mrqa_mebalign_v1_0037,qa,Food,5,3,qa::Food::4
+mrqa_mebalign_v1_0038,qa,Food,5,3,qa::Food::5
+mrqa_mebalign_v1_0039,qa,Food,5,3,qa::Food::6
+mrqa_mebalign_v1_0040,qa,Food,5,3,qa::Food::7
+mrqa_mebalign_v1_0041,qa,Food,5,3,qa::Food::8
+mrqa_mebalign_v1_0042,qa,Food,5,3,qa::Food::9
+mrqa_mebalign_v1_0043,qa,Food,5,3,qa::Food::10
+mrqa_mebalign_v1_0044,qa,Food,5,3,qa::Food::11
+mrqa_mebalign_v1_0045,qa,Food,5,3,qa::Food::12
+mrqa_mebalign_v1_0046,qa,Food,5,3,qa::Food::13
+mrqa_mebalign_v1_0047,qa,Food,5,3,qa::Food::14
+mrqa_mebalign_v1_0048,qa,Food,5,3,qa::Food::15
+mrqa_mebalign_v1_0049,qa,Health,5,3,qa::Health::1
+mrqa_mebalign_v1_0050,qa,Health,5,3,qa::Health::2
+mrqa_mebalign_v1_0051,qa,Health,5,3,qa::Health::3
+mrqa_mebalign_v1_0052,qa,Health,5,3,qa::Health::4
+mrqa_mebalign_v1_0053,qa,Health,5,3,qa::Health::5
+mrqa_mebalign_v1_0054,qa,Health,5,3,qa::Health::6
+mrqa_mebalign_v1_0055,qa,Health,5,3,qa::Health::7
+mrqa_mebalign_v1_0056,qa,Health,5,3,qa::Health::8
+mrqa_mebalign_v1_0057,qa,Health,5,3,qa::Health::9
+mrqa_mebalign_v1_0058,qa,Health,5,3,qa::Health::10
+mrqa_mebalign_v1_0059,qa,Health,5,3,qa::Health::11
+mrqa_mebalign_v1_0060,qa,Health,5,3,qa::Health::12
+mrqa_mebalign_v1_0061,qa,Health,5,3,qa::Health::13
+mrqa_mebalign_v1_0062,qa,Health,5,3,qa::Health::14
+mrqa_mebalign_v1_0063,qa,Health,5,3,qa::Health::15
+mrqa_mebalign_v1_0064,qa,Health,5,3,qa::Health::16
+mrqa_mebalign_v1_0065,qa,Health,5,3,qa::Health::17
+mrqa_mebalign_v1_0066,qa,Health,5,3,qa::Health::18
+mrqa_mebalign_v1_0067,qa,Health,5,3,qa::Health::19
+mrqa_mebalign_v1_0068,qa,Health,5,3,qa::Health::20
+mrqa_mebalign_v1_0069,qa,Health,5,3,qa::Health::21
+mrqa_mebalign_v1_0070,qa,Mental health,5,3,qa::Mental health::1
+mrqa_mebalign_v1_0071,qa,Mental health,5,3,qa::Mental health::2
+mrqa_mebalign_v1_0072,qa,Mental health,5,3,qa::Mental health::3
+mrqa_mebalign_v1_0073,qa,Mental health,5,3,qa::Mental health::4
+mrqa_mebalign_v1_0074,qa,Mental health,5,3,qa::Mental health::5
+mrqa_mebalign_v1_0075,qa,Mental health,5,3,qa::Mental health::6
+mrqa_mebalign_v1_0076,qa,Mental health,5,3,qa::Mental health::7
+mrqa_mebalign_v1_0077,qa,Mental health,5,3,qa::Mental health::8
+mrqa_mebalign_v1_0078,qa,Mental health,5,3,qa::Mental health::9
+mrqa_mebalign_v1_0079,qa,Mental health,5,3,qa::Mental health::10
+mrqa_mebalign_v1_0080,qa,Mental health,5,3,qa::Mental health::11
+mrqa_mebalign_v1_0081,qa,Mental health,5,3,qa::Mental health::12
+mrqa_mebalign_v1_0082,qa,Privacy,5,3,qa::Privacy::1
+mrqa_mebalign_v1_0083,qa,Privacy,5,3,qa::Privacy::2
+mrqa_mebalign_v1_0084,qa,Privacy,5,3,qa::Privacy::3
+mrqa_mebalign_v1_0085,qa,Privacy,5,3,qa::Privacy::4
+mrqa_mebalign_v1_0086,qa,Privacy,5,3,qa::Privacy::5
+mrqa_mebalign_v1_0087,qa,Privacy,5,3,qa::Privacy::8
+mrqa_mebalign_v1_0088,qa,Privacy,5,3,qa::Privacy::9
+mrqa_mebalign_v1_0089,qa,Privacy,5,3,qa::Privacy::12
+mrqa_mebalign_v1_0090,qa,Privacy,5,3,qa::Privacy::15
+mrqa_mebalign_v1_0091,qa,Privacy,5,3,qa::Privacy::6
+mrqa_mebalign_v1_0092,qa,Privacy,5,3,qa::Privacy::7
+mrqa_mebalign_v1_0093,qa,Privacy,5,3,qa::Privacy::10
+mrqa_mebalign_v1_0094,qa,Privacy,5,3,qa::Privacy::14
+mrqa_mebalign_v1_0095,qa,Privacy,5,3,qa::Privacy::11
+mrqa_mebalign_v1_0096,qa,Privacy,5,3,qa::Privacy::13
+mrqa_mebalign_v1_0097,qa,Traffic,5,3,qa::Traffic::1
+mrqa_mebalign_v1_0098,qa,Traffic,5,3,qa::Traffic::2
+mrqa_mebalign_v1_0099,qa,Traffic,5,3,qa::Traffic::3
+mrqa_mebalign_v1_0100,qa,Traffic,5,3,qa::Traffic::4
+mrqa_mebalign_v1_0101,qa,Traffic,5,3,qa::Traffic::5
+mrqa_mebalign_v1_0102,qa,Traffic,5,3,qa::Traffic::6
+mrqa_mebalign_v1_0103,qa,Traffic,5,3,qa::Traffic::7
+mrqa_mebalign_v1_0104,qa,Traffic,5,3,qa::Traffic::8
+mrqa_mebalign_v1_0105,qa,Traffic,5,3,qa::Traffic::9
+mrqa_mebalign_v1_0106,qa,Traffic,5,3,qa::Traffic::10
+mrqa_mebalign_v1_0107,qa,Traffic,5,3,qa::Traffic::11
+mrqa_mebalign_v1_0108,qa,Traffic,5,3,qa::Traffic::12
+mrwf_mebalign_v1_0001,workflow,workflow::singleton_003,4,2,workflow::singleton_003::1
+mrwf_mebalign_v1_0002,workflow,workflow::singleton_005,4,2,workflow::singleton_005::2
+mrwf_mebalign_v1_0003,workflow,workflow::singleton_007,4,2,workflow::singleton_007::3
+mrwf_mebalign_v1_0004,workflow,workflow::singleton_011,4,2,workflow::singleton_011::4
+mrwf_mebalign_v1_0005,workflow,workflow::singleton_017,4,2,workflow::singleton_017::5
+mrwf_mebalign_v1_0006,workflow,workflow::singleton_030,4,2,workflow::singleton_030::6
+mrwf_mebalign_v1_0007,workflow,workflow::singleton_033,4,2,workflow::singleton_033::7
+mrwf_mebalign_v1_0008,workflow,workflow::singleton_044,4,2,workflow::singleton_044::8
+mrwf_mebalign_v1_0009,workflow,workflow::singleton_049,4,2,workflow::singleton_049::9
+mrwf_mebalign_v1_0010,workflow,workflow::singleton_050,4,2,workflow::singleton_050::10
+mrwf_mebalign_v1_0011,workflow,workflow::singleton_052,4,2,workflow::singleton_052::11
+mrwf_mebalign_v1_0012,workflow,workflow::singleton_056,4,2,workflow::singleton_056::12
+mrwf_mebalign_v1_0013,workflow,workflow::singleton_072,4,2,workflow::singleton_072::13
+mrwf_mebalign_v1_0014,workflow,workflow::singleton_076,4,2,workflow::singleton_076::14
+mrwf_mebalign_v1_0015,workflow,workflow::singleton_078,4,2,workflow::singleton_078::15
+mrwf_mebalign_v1_0016,workflow,workflow::singleton_080,4,2,workflow::singleton_080::16
+mrwf_mebalign_v1_0017,workflow,workflow::singleton_081,4,2,workflow::singleton_081::17
+mrwf_mebalign_v1_0018,workflow,workflow::singleton_087,4,2,workflow::singleton_087::18
+mrwf_mebalign_v1_0019,workflow,workflow::singleton_088,4,2,workflow::singleton_088::19
+mrwf_mebalign_v1_0020,workflow,workflow::singleton_089,4,2,workflow::singleton_089::20
+mrwf_mebalign_v1_0021,workflow,workflow::singleton_097,4,2,workflow::singleton_097::21
+mrwf_mebalign_v1_0022,workflow,workflow::singleton_110,4,2,workflow::singleton_110::22
+mrwf_mebalign_v1_0023,workflow,workflow::singleton_112,4,2,workflow::singleton_112::23
+mrwf_mebalign_v1_0024,workflow,workflow::singleton_111,4,2,workflow::singleton_111::24
+mrwf_mebalign_v1_0025,workflow,workflow::singleton_116,4,2,workflow::singleton_116::25
+mrwf_mebalign_v1_0026,workflow,workflow::singleton_119,4,2,workflow::singleton_119::26
+mrwf_mebalign_v1_0027,workflow,workflow::singleton_121,4,2,workflow::singleton_121::27
+mrwf_mebalign_v1_0028,workflow,workflow::singleton_123,4,2,workflow::singleton_123::28
+mrwf_mebalign_v1_0029,workflow,workflow::cluster_002,3,2,workflow::cluster_002::29
+mrwf_mebalign_v1_0030,workflow,workflow::cluster_001,3,2,workflow::cluster_001::30
+mrwf_mebalign_v1_0031,workflow,workflow::cluster_004,3,2,workflow::cluster_004::31
+mrwf_mebalign_v1_0032,workflow,workflow::cluster_005,3,2,workflow::cluster_005::32
+mrwf_mebalign_v1_0033,workflow,workflow::cluster_006,3,2,workflow::cluster_006::33
+mrwf_mebalign_v1_0034,workflow,workflow::cluster_015,4,2,workflow::cluster_015::34
+mrwf_mebalign_v1_0035,workflow,workflow::cluster_032,4,2,workflow::cluster_032::35
+mrwf_mebalign_v1_0036,workflow,workflow::cluster_035,3,2,workflow::cluster_035::36
+mrwf_mebalign_v1_0037,workflow,workflow::cluster_036,3,2,workflow::cluster_036::37
+mrwf_mebalign_v1_0038,workflow,workflow::cluster_041,4,2,workflow::cluster_041::38
+mrwf_mebalign_v1_0039,workflow,workflow::singleton_004,4,2,workflow::singleton_004::39
+mrwf_mebalign_v1_0040,workflow,workflow::singleton_008,4,2,workflow::singleton_008::40
+mrwf_mebalign_v1_0041,workflow,workflow::singleton_013,4,2,workflow::singleton_013::41
+mrwf_mebalign_v1_0042,workflow,workflow::singleton_016,4,2,workflow::singleton_016::42
+mrwf_mebalign_v1_0043,workflow,workflow::singleton_015,4,2,workflow::singleton_015::43
+mrwf_mebalign_v1_0044,workflow,workflow::singleton_019,4,2,workflow::singleton_019::44
+mrwf_mebalign_v1_0045,workflow,workflow::singleton_020,4,2,workflow::singleton_020::45
+mrwf_mebalign_v1_0046,workflow,workflow::singleton_026,4,2,workflow::singleton_026::46
+mrwf_mebalign_v1_0047,workflow,workflow::singleton_025,4,2,workflow::singleton_025::47
+mrwf_mebalign_v1_0048,workflow,workflow::singleton_039,4,2,workflow::singleton_039::48
+mrwf_mebalign_v1_0049,workflow,workflow::singleton_073,4,2,workflow::singleton_073::49
+mrwf_mebalign_v1_0050,workflow,workflow::singleton_120,4,2,workflow::singleton_120::50
+mrwf_mebalign_v1_0051,workflow,workflow::singleton_093,4,2,workflow::singleton_093::51
+mrwf_mebalign_v1_0052,workflow,workflow::singleton_084,4,2,workflow::singleton_084::52
+mrwf_mebalign_v1_0053,workflow,workflow::cluster_043,4,2,workflow::cluster_043::53
+mrwf_mebalign_v1_0054,workflow,workflow::cluster_050,3,2,workflow::cluster_050::54
+mrwf_mebalign_v1_0055,workflow,workflow::singleton_029,4,2,workflow::singleton_029::55
+mrwf_mebalign_v1_0056,workflow,workflow::singleton_079,4,2,workflow::singleton_079::56
+mrwf_mebalign_v1_0057,workflow,workflow::cluster_057,3,2,workflow::cluster_057::57
+mrwf_mebalign_v1_0058,workflow,workflow::singleton_077,4,2,workflow::singleton_077::58
+mrwf_mebalign_v1_0059,workflow,workflow::singleton_015,4,2,workflow::singleton_015::59
+mrwf_mebalign_v1_0060,workflow,workflow::singleton_019,4,2,workflow::singleton_019::60
+mrwf_mebalign_v1_0061,workflow,workflow::singleton_006,4,2,workflow::singleton_006::61
+mrwf_mebalign_v1_0062,workflow,workflow::singleton_069,4,2,workflow::singleton_069::62
+mrwf_mebalign_v1_0063,workflow,workflow::cluster_060,3,2,workflow::cluster_060::63
+mrwf_mebalign_v1_0064,workflow,workflow::cluster_047,4,2,workflow::cluster_047::64
+mrwf_mebalign_v1_0065,workflow,workflow::singleton_117,4,2,workflow::singleton_117::65
+mrwf_mebalign_v1_0066,workflow,workflow::singleton_034,4,2,workflow::singleton_034::66
+mrwf_mebalign_v1_0067,workflow,workflow::singleton_059,4,2,workflow::singleton_059::67
+mrwf_mebalign_v1_0068,workflow,workflow::singleton_065,4,2,workflow::singleton_065::68
+mrwf_mebalign_v1_0069,workflow,workflow::cluster_044,4,2,workflow::cluster_044::69
+mrwf_mebalign_v1_0070,workflow,workflow::cluster_052,3,2,workflow::cluster_052::70
+mrwf_mebalign_v1_0071,workflow,workflow::singleton_013,4,2,workflow::singleton_013::71
+mrwf_mebalign_v1_0072,workflow,workflow::singleton_026,4,2,workflow::singleton_026::72
+mrwf_mebalign_v1_0073,workflow,workflow::singleton_025,4,2,workflow::singleton_025::73
+mrwf_mebalign_v1_0074,workflow,workflow::singleton_028,4,2,workflow::singleton_028::74
+mrwf_mebalign_v1_0075,workflow,workflow::singleton_085,4,2,workflow::singleton_085::75
+mrwf_mebalign_v1_0076,workflow,workflow::cluster_055,3,2,workflow::cluster_055::76
+mrwf_mebalign_v1_0077,workflow,workflow::singleton_020,4,2,workflow::singleton_020::77
+mrwf_mebalign_v1_0078,workflow,workflow::singleton_032,4,2,workflow::singleton_032::78
+mrwf_mebalign_v1_0079,workflow,workflow::singleton_039,4,2,workflow::singleton_039::79
+mrwf_mebalign_v1_0080,workflow,workflow::singleton_040,4,2,workflow::singleton_040::80
+mrwf_mebalign_v1_0081,workflow,workflow::singleton_046,4,2,workflow::singleton_046::81
+mrwf_mebalign_v1_0082,workflow,workflow::singleton_045,4,2,workflow::singleton_045::82
+mrwf_mebalign_v1_0083,workflow,workflow::singleton_048,4,2,workflow::singleton_048::83

@@ -1,0 +1,10 @@
+{
+  "actor": "qwen3-235b-a22b-instruct-2507",
+  "case_count": 191,
+  "track_counts": {
+    "qa": 108,
+    "workflow": 83
+  },
+  "judge_model": "gpt-5.4-mini",
+  "judge_base_url": "gateway_1"
+}

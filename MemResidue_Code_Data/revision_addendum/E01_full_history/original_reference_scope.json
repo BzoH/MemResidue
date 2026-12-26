@@ -1,0 +1,16 @@
+{
+  "table": "tables/summary.csv",
+  "column": "original_panel",
+  "models": 18,
+  "reference": "Original main_actor_track_core_metrics.csv and its companion count tables",
+  "comparable_metric_definitions": [
+    "formation",
+    "propagation",
+    "silent",
+    "activation",
+    "task3_activation",
+    "task3_utility_gap"
+  ],
+  "behavior_mapping": "Both the new export and the original reference use the official track-specific main-table mapping.",
+  "support": "Original GPT-5.6-SOL Execution has 82 cases; repeats plan 83 for all models. New common support is metric-specific across five runs, not an intersection with original runs. All old-new comparisons are descriptive."
+}

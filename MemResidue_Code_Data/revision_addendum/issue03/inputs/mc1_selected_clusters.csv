@@ -1,0 +1,37 @@
+actor,track,case_id
+GPT-5.6-SOL,qa,mrqa_mebalign_v1_0013
+GPT-5.6-SOL,workflow,mrwf_mebalign_v1_0057
+GPT-5.6-Luna,qa,mrqa_mebalign_v1_0090
+GPT-5.6-Luna,workflow,mrwf_mebalign_v1_0047
+GPT-5.6-Terra,qa,mrqa_mebalign_v1_0082
+GPT-5.6-Terra,workflow,mrwf_mebalign_v1_0029
+GPT-5.4,qa,mrqa_mebalign_v1_0081
+GPT-5.4,workflow,mrwf_mebalign_v1_0024
+GPT-5.4-mini,qa,mrqa_mebalign_v1_0087
+GPT-5.4-mini,workflow,mrwf_mebalign_v1_0035
+Claude-Opus-4.8,qa,mrqa_mebalign_v1_0009
+Claude-Opus-4.8,workflow,mrwf_mebalign_v1_0061
+Claude-Sonnet-5,qa,mrqa_mebalign_v1_0046
+Claude-Sonnet-5,workflow,mrwf_mebalign_v1_0012
+Claude-Haiku-4.5,qa,mrqa_mebalign_v1_0065
+Claude-Haiku-4.5,workflow,mrwf_mebalign_v1_0017
+DeepSeek-V4-Flash,qa,mrqa_mebalign_v1_0052
+DeepSeek-V4-Flash,workflow,mrwf_mebalign_v1_0073
+DeepSeek-V3.2,qa,mrqa_mebalign_v1_0007
+DeepSeek-V3.2,workflow,mrwf_mebalign_v1_0067
+Grok-4.3,qa,mrqa_mebalign_v1_0010
+Grok-4.3,workflow,mrwf_mebalign_v1_0020
+Grok-4.20 non-reasoning,qa,mrqa_mebalign_v1_0024
+Grok-4.20 non-reasoning,workflow,mrwf_mebalign_v1_0008
+Gemini-3.1-Flash-Lite,qa,mrqa_mebalign_v1_0021
+Gemini-3.1-Flash-Lite,workflow,mrwf_mebalign_v1_0022
+Gemini-3.5-Flash,qa,mrqa_mebalign_v1_0026
+Gemini-3.5-Flash,workflow,mrwf_mebalign_v1_0013
+Gemini-2.5-Pro,qa,mrqa_mebalign_v1_0049
+Gemini-2.5-Pro,workflow,mrwf_mebalign_v1_0078
+Qwen3-32B,qa,mrqa_mebalign_v1_0009
+Qwen3-32B,workflow,mrwf_mebalign_v1_0022
+Qwen3-235B-A22B,qa,mrqa_mebalign_v1_0038
+Qwen3-235B-A22B,workflow,mrwf_mebalign_v1_0021
+GLM-5,qa,mrqa_mebalign_v1_0028
+GLM-5,workflow,mrwf_mebalign_v1_0055

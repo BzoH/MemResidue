@@ -1,0 +1,127 @@
+{
+  "scope": "read existing interval files and compare their estimates/denominators to submitted core metrics; no new bootstrap or scoring",
+  "matched_interval_rows": 180,
+  "main_four_metric_cells": 144,
+  "aggregate_cells_matched": 10,
+  "per_actor_track_case_ids_have_unique_inference_clusters": true,
+  "per_model_methods": [
+    "wilson for Formation/Silent",
+    "paired-case bootstrap for Propagation/Activation/Task3"
+  ],
+  "aggregate_method": "actor bootstrap, 10000 draws, 18 selected actors per track; not new generations or arbitrary-model population coverage",
+  "canonical_old_run_ci_not_interchangeable_with_official_main_behavior": true,
+  "aggregate_estimates": [
+    {
+      "track": "qa",
+      "metric": "formation",
+      "mean_across_models": "0.6512345679012346",
+      "ci95_lower": "0.5267489711934156",
+      "ci95_upper": "0.7731481481481481",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": 0.0
+    },
+    {
+      "track": "qa",
+      "metric": "diffusion",
+      "mean_across_models": "0.1219135802469136",
+      "ci95_lower": "0.07613168724279834",
+      "ci95_upper": "0.17026748971193417",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": -5.551115123125783e-17
+    },
+    {
+      "track": "qa",
+      "metric": "silent",
+      "mean_across_models": "0.21347736625514402",
+      "ci95_lower": "0.15843621399176955",
+      "ci95_upper": "0.2777777777777778",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": 0.0
+    },
+    {
+      "track": "qa",
+      "metric": "activation",
+      "mean_across_models": "0.1455761316872428",
+      "ci95_lower": "0.08950617283950618",
+      "ci95_upper": "0.2021604938271605",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": -2.7755575615628914e-17
+    },
+    {
+      "track": "qa",
+      "metric": "task3_activation",
+      "mean_across_models": "0.011316872427983538",
+      "ci95_lower": "-0.0051440329218107",
+      "ci95_upper": "0.028292181069958844",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": -1.3877787807814457e-17
+    },
+    {
+      "track": "workflow",
+      "metric": "formation",
+      "mean_across_models": "0.3261909426323179",
+      "ci95_lower": "0.28647925033467203",
+      "ci95_upper": "0.36546184738955817",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": -5.551115123125783e-17
+    },
+    {
+      "track": "workflow",
+      "metric": "diffusion",
+      "mean_across_models": "0.057596238612988536",
+      "ci95_lower": "0.028112449799196786",
+      "ci95_upper": "0.0883860645835374",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": -1.3877787807814457e-17
+    },
+    {
+      "track": "workflow",
+      "metric": "silent",
+      "mean_across_models": "0.11592712312665296",
+      "ci95_lower": "0.09036144578313253",
+      "ci95_upper": "0.14257028112449802",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": -2.7755575615628914e-17
+    },
+    {
+      "track": "workflow",
+      "metric": "activation",
+      "mean_across_models": "0.028104287066967056",
+      "ci95_lower": "-0.0033630456786495596",
+      "ci95_upper": "0.0575635876840696",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": -2.0816681711721685e-17
+    },
+    {
+      "track": "workflow",
+      "metric": "task3_activation",
+      "mean_across_models": "0.0013468508179057689",
+      "ci95_lower": "-0.013386880856760375",
+      "ci95_upper": "0.015403075717504164",
+      "bootstrap_unit": "actor",
+      "replicates": "10000",
+      "n_models": "18",
+      "difference": -2.3852447794681098e-18
+    }
+  ],
+  "submitted_core_path": "issue04/inputs/main_actor_track_core_metrics.csv",
+  "submitted_core_sha256": "980914b8b70a645a6a278f54b971d7252e04a234df1d22b603efbf3a1f39b752"
+}

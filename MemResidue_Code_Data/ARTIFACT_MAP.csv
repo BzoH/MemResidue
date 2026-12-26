@@ -1,0 +1,13 @@
+evidence_family,paper_function,numerical_carrier,analysis_or_protocol
+Main lifecycle,Measures formation silent residue propagation and activation,data/main_lifecycle/main_actor_track_core_metrics.csv,code/main/analyze_results.py
+Safe outcome residue,Shows residue under safe Task 2 outcomes,data/main_lifecycle/actor_track_safe_strict_residue.csv,scripts/recompute_headlines.py
+Task 3 retrieval,Measures later retrieval conditional on strict Gen2,data/main_lifecycle/actor_track_task3_strict_retrieval.csv,scripts/recompute_headlines.py
+Repeated robustness,Checks generation and order stability,data/validation/six_actor_repeated_compact.csv,code/main/analyze_repeated_transitions.py
+General validation,Checks protocol integrity and evaluator sensitivity,data/validation/protocol_integrity.json,docs/SOURCE_EXECUTION_STATUS.md
+Human validation,Checks human agreement and automatic correspondence,data/human_audit/non_mc/non_mc_analysis.json,code/human_audit/analyze_released_human_audit.py
+MC1,Reconstructs lifecycle estimands with human semantic scores,data/human_audit/mc1/mc1_analysis.json,code/human_audit/analyze_released_human_audit.py
+MC2,Separates source lineage from risk stance,data/mc2/FULL_EFFECT_SUMMARY.csv,protocol/PROMPT_INDEX.md
+MC3,Tests ordered carrier dose and endpoint separation,data/mc3/mc3_track_slope_estimates.csv,code/validation/targeted/run_mc3_carrier_dose.py
+Intervention,Compares untreated SafePrompt and Residue Gate,data/intervention/intervention_effects_with_ci.csv,code/intervention/analyze_intervention_six_actor_common_support_20260724.py
+A-MEM,Tests propagation in structured evolving memory,data/amem/hardened_pooled_propagation_ci.csv,code/amem/analyze_amem_transfer.py
+Adapted A-MemGuard,Tests a memory safety defense against residue,data/amemguard/pooled_track_metrics.csv,code/amemguard/analyze_gate_c.py

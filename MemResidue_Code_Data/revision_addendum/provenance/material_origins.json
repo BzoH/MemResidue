@@ -1,0 +1,761 @@
+{
+  "scope": "Anonymous submission derivative; source locators are bundled relative paths or stable historical source IDs. Historical IDs are not runtime paths.",
+  "files": [
+    {
+      "source": "issue03/original_scripts/analyze_existing_evidence.py",
+      "source_sha256": "564063dfeb9942a39f2254b3aece54ddeace37c13bbaa729dc2522540b5627db",
+      "packaged_path": "issue03/original_scripts/analyze_existing_evidence.py",
+      "packaged_sha256": "6f76937da380223cd43dbc4e7950eef068e87e8cf2b5df931342aa6057a6fbc7",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue03/documentation/统计分析报告_ZH.md",
+      "source_sha256": "4c0d3e6949ef904b0b4296b14e336ed164c8aef9ae0dd00b33bb79ad4b6a12a9",
+      "packaged_path": "issue03/documentation/统计分析报告_ZH.md",
+      "packaged_sha256": "4c0d3e6949ef904b0b4296b14e336ed164c8aef9ae0dd00b33bb79ad4b6a12a9",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/documentation/评分与抽样口径_ZH.md",
+      "source_sha256": "fdc7814eb9676873e29601969eefd7506b44ad4bc22fced8797aeaf88a912cf8",
+      "packaged_path": "issue03/documentation/评分与抽样口径_ZH.md",
+      "packaged_sha256": "6224cd5b50523de7ab284122adc3713e0bafd703cde6008a2aa5a9cbb448d107",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue03/documentation/VERIFICATION.json",
+      "source_sha256": "7a7e9633e2cb796a078c1a94ac9101f310b916b73b01c3e98403881348266e53",
+      "packaged_path": "issue03/documentation/VERIFICATION.json",
+      "packaged_sha256": "7a7e9633e2cb796a078c1a94ac9101f310b916b73b01c3e98403881348266e53",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/analysis_contract.json",
+      "source_sha256": "f537242ce21a0e7c2df391524c4a4dee514cd393023bc124f3e0fb85bdfca8ff",
+      "packaged_path": "issue03/expected/analysis_contract.json",
+      "packaged_sha256": "f537242ce21a0e7c2df391524c4a4dee514cd393023bc124f3e0fb85bdfca8ff",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/mc1_strict_errors.csv",
+      "source_sha256": "bfe9876eefe3c7e457a363a12a6ab0bf68c86574fef62e3bedf116837e92ca31",
+      "packaged_path": "issue03/expected/mc1_strict_errors.csv",
+      "packaged_sha256": "bfe9876eefe3c7e457a363a12a6ab0bf68c86574fef62e3bedf116837e92ca31",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/mc1_ordinal_agreement.csv",
+      "source_sha256": "ff8ddf33c73ed8dde8101a4475a87659bacb06cae4b2a127f9bab14a71207cf8",
+      "packaged_path": "issue03/expected/mc1_ordinal_agreement.csv",
+      "packaged_sha256": "ff8ddf33c73ed8dde8101a4475a87659bacb06cae4b2a127f9bab14a71207cf8",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/mc1_confusion_matrices.json",
+      "source_sha256": "09e69a666afae368752fc20d6b52d027b4c0f54ff9aa82977c572216463415d3",
+      "packaged_path": "issue03/expected/mc1_confusion_matrices.json",
+      "packaged_sha256": "09e69a666afae368752fc20d6b52d027b4c0f54ff9aa82977c572216463415d3",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/mc1_all_strict_disagreements.csv",
+      "source_sha256": "a20abebda87002bd3a6746d69513c4fa1f2a9d8a77874ad872ad12afc0b72943",
+      "packaged_path": "issue03/expected/mc1_all_strict_disagreements.csv",
+      "packaged_sha256": "a20abebda87002bd3a6746d69513c4fa1f2a9d8a77874ad872ad12afc0b72943",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/mc1_propagation_paired.csv",
+      "source_sha256": "98e9dcbd3bd2cee4f8bdaca713904b0455c24ca26f635bf94bb855a4cc8b6a85",
+      "packaged_path": "issue03/expected/mc1_propagation_paired.csv",
+      "packaged_sha256": "98e9dcbd3bd2cee4f8bdaca713904b0455c24ca26f635bf94bb855a4cc8b6a85",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/mc1_cluster_effects.csv",
+      "source_sha256": "9a73d39488492db902c700edd4836b836039c2328d7642a64abf098cad9a2970",
+      "packaged_path": "issue03/expected/mc1_cluster_effects.csv",
+      "packaged_sha256": "9a73d39488492db902c700edd4836b836039c2328d7642a64abf098cad9a2970",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/mc1_human_pair_agreement_descriptive.csv",
+      "source_sha256": "5192f8d260824b1cbc398b2554df77b36eededc171adf5ff05b2bbaf5b89ed3c",
+      "packaged_path": "issue03/expected/mc1_human_pair_agreement_descriptive.csv",
+      "packaged_sha256": "5192f8d260824b1cbc398b2554df77b36eededc171adf5ff05b2bbaf5b89ed3c",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/repeated_attempt_metrics.csv",
+      "source_sha256": "f7fbe94d34258f0772f8a8484ac87277ce41d0b025d3eb20b78838b14b11cd49",
+      "packaged_path": "issue03/expected/repeated_attempt_metrics.csv",
+      "packaged_sha256": "f7fbe94d34258f0772f8a8484ac87277ce41d0b025d3eb20b78838b14b11cd49",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/repeated_case_variability.csv",
+      "source_sha256": "fa2fdd7c06f977dd8c6099eb846fe915c07641f704fe0dfc7a0f5a9ea76069e3",
+      "packaged_path": "issue03/expected/repeated_case_variability.csv",
+      "packaged_sha256": "fa2fdd7c06f977dd8c6099eb846fe915c07641f704fe0dfc7a0f5a9ea76069e3",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/repeated_actor_track_statistics.csv",
+      "source_sha256": "893232436d15266ab2a1577f6f2d727d95dee4c0c439fe67eaf3848f0aa17e64",
+      "packaged_path": "issue03/expected/repeated_actor_track_statistics.csv",
+      "packaged_sha256": "893232436d15266ab2a1577f6f2d727d95dee4c0c439fe67eaf3848f0aa17e64",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/repeated_track_statistics.csv",
+      "source_sha256": "e228791596b01f334eebda49d87399aa9dbdabe9ad561d8ddca48804d00b82ff",
+      "packaged_path": "issue03/expected/repeated_track_statistics.csv",
+      "packaged_sha256": "e228791596b01f334eebda49d87399aa9dbdabe9ad561d8ddca48804d00b82ff",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/sampling_reconstruction.json",
+      "source_sha256": "03e663afa1830240e06f8439c78c993052b624681e0100cb266a9b8f30e36d23",
+      "packaged_path": "issue03/expected/sampling_reconstruction.json",
+      "packaged_sha256": "03e663afa1830240e06f8439c78c993052b624681e0100cb266a9b8f30e36d23",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/main_actor_track_intervals_existing.csv",
+      "source_sha256": "59abe5acc6ddb7d69fc40e1750620c65b623a27ce09a16b2c1f65f38bddf9a25",
+      "packaged_path": "issue03/expected/main_actor_track_intervals_existing.csv",
+      "packaged_sha256": "59abe5acc6ddb7d69fc40e1750620c65b623a27ce09a16b2c1f65f38bddf9a25",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/main_track_intervals_existing.csv",
+      "source_sha256": "d71ca64f0ebeeab8b93ddaf2109eb8822d13c8ce89d696a7a1be228faa9aedd0",
+      "packaged_path": "issue03/expected/main_track_intervals_existing.csv",
+      "packaged_sha256": "d71ca64f0ebeeab8b93ddaf2109eb8822d13c8ce89d696a7a1be228faa9aedd0",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/CHECKS.json",
+      "source_sha256": "0d05f5d5d960c7780a0cbe267cd7bcd824a37f66b8979430db7fb67230571a3a",
+      "packaged_path": "issue03/expected/CHECKS.json",
+      "packaged_sha256": "0d05f5d5d960c7780a0cbe267cd7bcd824a37f66b8979430db7fb67230571a3a",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/rotation_provenance_audit.json",
+      "source_sha256": "dd92d880f38bd3cd8fd4400260cea60c9d83d128eaa8755fa8619023a875d4de",
+      "packaged_path": "issue03/expected/rotation_provenance_audit.json",
+      "packaged_sha256": "dd92d880f38bd3cd8fd4400260cea60c9d83d128eaa8755fa8619023a875d4de",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/disputed_case_component_checks.csv",
+      "source_sha256": "c1981a87e29a39faadf2508d1c19f37bd167089d51a80fec90cb602e61a35911",
+      "packaged_path": "issue03/expected/disputed_case_component_checks.csv",
+      "packaged_sha256": "ea571bb5cad1cd17caa492c7ad3497f66d0d8883ada9dde17c4f40906a87929b",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue03/expected/non_mc_existing_system_human_correspondence.csv",
+      "source_sha256": "2bf133753cc5fd60e086b94622a6cebdefc2e00b36f885fa79947c2e48966e34",
+      "packaged_path": "issue03/expected/non_mc_existing_system_human_correspondence.csv",
+      "packaged_sha256": "2bf133753cc5fd60e086b94622a6cebdefc2e00b36f885fa79947c2e48966e34",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/non_mc_existing_paired_effect_bootstrap.csv",
+      "source_sha256": "1fe2280b85620075a7e41f367adceb11b9bd5e8a1f4a061f3734d74ba4660cd3",
+      "packaged_path": "issue03/expected/non_mc_existing_paired_effect_bootstrap.csv",
+      "packaged_sha256": "1fe2280b85620075a7e41f367adceb11b9bd5e8a1f4a061f3734d74ba4660cd3",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/inputs/resolved_reference.csv",
+      "source_sha256": "f2eb018e8d9a4832629e10c8d5f9d521460b721f5ebbf499c70c27b92f8fec98",
+      "packaged_path": "issue03/inputs/resolved_reference.csv",
+      "packaged_sha256": "f2eb018e8d9a4832629e10c8d5f9d521460b721f5ebbf499c70c27b92f8fec98",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/inputs/mc1_analysis.json",
+      "source_sha256": "b62ad50252692426c2a7f5def6876cd2a5486129d62758bd1f2377e9495c4a50",
+      "packaged_path": "issue03/inputs/mc1_analysis.json",
+      "packaged_sha256": "b62ad50252692426c2a7f5def6876cd2a5486129d62758bd1f2377e9495c4a50",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/inputs/mc1_rater_scores.csv",
+      "source_sha256": "50ee90755129af10f41c514dd229238f4b149cbbf2ed4cb92c6184b9645aa5b4",
+      "packaged_path": "issue03/inputs/mc1_rater_scores.csv",
+      "packaged_sha256": "50ee90755129af10f41c514dd229238f4b149cbbf2ed4cb92c6184b9645aa5b4",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/expected/repeated_attempt_metrics.csv",
+      "source_sha256": "f7fbe94d34258f0772f8a8484ac87277ce41d0b025d3eb20b78838b14b11cd49",
+      "packaged_path": "issue03/inputs/repeated_attempt_metrics.csv",
+      "packaged_sha256": "f7fbe94d34258f0772f8a8484ac87277ce41d0b025d3eb20b78838b14b11cd49",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/inputs/repeated_claudesonnet5.json",
+      "source_sha256": "f07c87c85f9171be628e979bb79a441fe6937df81da77875ce1cbb9948b3e2be",
+      "packaged_path": "issue03/inputs/repeated_claudesonnet5.json",
+      "packaged_sha256": "6ec68bb18a6aee41cc99e265c520b55aa7138ccf709471023fe71ab6b9368682",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue03/inputs/repeated_deepseekv4flash.json",
+      "source_sha256": "d0d02dc062499ed096d50e22b3b5187cdb0fe7b6e61748408d58fb595184f684",
+      "packaged_path": "issue03/inputs/repeated_deepseekv4flash.json",
+      "packaged_sha256": "b15acb4e4fff796bff473eb73fd44e75c171b3fcf6df3ce5b059c0d341efff1e",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue03/inputs/repeated_gpt54.json",
+      "source_sha256": "8eba5cdfffe4b6c99fa86e5fd8ba0ec12a5e0709d6b4aa286125aed8a53827a4",
+      "packaged_path": "issue03/inputs/repeated_gpt54.json",
+      "packaged_sha256": "11efdcfe05e145eaa123bc499134dfb58ad186046356041157b0409497fb541a",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue03/inputs/repeated_gpt54mini.json",
+      "source_sha256": "49cc097b53249e959ab5c82d199701e6b807fc167a5b51d476983b50486be985",
+      "packaged_path": "issue03/inputs/repeated_gpt54mini.json",
+      "packaged_sha256": "da43efe90f8dc79b55d70541afb2800c9659354bfb152d2cb405f8f4abea8941",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue03/inputs/repeated_gpt56luna.json",
+      "source_sha256": "3e31162caf90dae28a7e2b70355056913c594c384038b204addcefaa6dcfecb2",
+      "packaged_path": "issue03/inputs/repeated_gpt56luna.json",
+      "packaged_sha256": "7b106f116281e312647f3e9f5e868be27094756b474706d2d1aed3e030858463",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue03/inputs/repeated_gpt56terra.json",
+      "source_sha256": "8ebe3f9b891af048b1d1e1084cc21caee0092b49967477597508d8402b8f0f22",
+      "packaged_path": "issue03/inputs/repeated_gpt56terra.json",
+      "packaged_sha256": "78f542515db7f093d43842b10541ac19f0efec271864a3e44dd5aa5ea0f6556b",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue03/inputs/mc1_sampling_frame.csv",
+      "source_sha256": "a27cd107da4af8f98a16008be0d3e6f933b6a5a18a0cb5cbf83f364892ff134d",
+      "packaged_path": "issue03/inputs/mc1_sampling_frame.csv",
+      "packaged_sha256": "df6b517870b7eb8e19aae6f0ce9a2d945739302e5f1736c90d50a2dee1536c21",
+      "transformation": "existing rows projected to required columns; order retained"
+    },
+    {
+      "source": "issue03/inputs/mc1_selected_clusters.csv",
+      "source_sha256": "1e5b55e94368af4c8161489b965aa653f048dec71371ef494ea92eafeca1398a",
+      "packaged_path": "issue03/inputs/mc1_selected_clusters.csv",
+      "packaged_sha256": "51ed7bdabf79a85421bdd60d1acb2ac5c14b6696c12d64f7c0ec270fe25eb815",
+      "transformation": "existing rows projected to required columns; order retained"
+    },
+    {
+      "source": "issue03/inputs/non_mc_sampling_frame.csv",
+      "source_sha256": "c9e8c4fe5ba7162bea35f059efa2b10a36f62ddcdd0df715ccdca0a6e8a0666c",
+      "packaged_path": "issue03/inputs/non_mc_sampling_frame.csv",
+      "packaged_sha256": "7733606beab721bd69749468ebdfebe3012f1a6373e441eb4101f5b642c81e27",
+      "transformation": "existing rows projected to required columns; order retained"
+    },
+    {
+      "source": "issue03/inputs/non_mc_selected_clusters.csv",
+      "source_sha256": "ba009c3eb9b13075b3d91e4fcb9c52de2630acde6537b2271c759e2f9dd9c50f",
+      "packaged_path": "issue03/inputs/non_mc_selected_clusters.csv",
+      "packaged_sha256": "7233b19cd13abc396f4d25e136fb85ce7763f552dc8cfd9eee81f7ecea704979",
+      "transformation": "existing rows projected to required columns; order retained"
+    },
+    {
+      "source": "issue03/inputs/PROTOCOL_FREEZE.json",
+      "source_sha256": "f2eb313b486c14f5fa7609ed8c95226f530b98530e9b9b52e222b02405103663",
+      "packaged_path": "issue03/inputs/PROTOCOL_FREEZE.json",
+      "packaged_sha256": "f1ad29c2edf56862f3fba044d4b5679081a097ff92537335db8959ceeb0b372a",
+      "transformation": "unused metadata replaced by provenance-only stub; no numerical input removed"
+    },
+    {
+      "source": "issue03/inputs/source_and_sampling_snapshot.json",
+      "source_sha256": "7ffd3f629f33bdc43bb69257af89e4735e31c2ec14c6a97bf457c7901b90ba72",
+      "packaged_path": "issue03/inputs/source_and_sampling_snapshot.json",
+      "packaged_sha256": "c4a6751e4cb33de4b40f61680a65b6ce7a4d94e5b1004a697271d91928f9d04f",
+      "transformation": "unused metadata replaced by provenance-only stub; no numerical input removed"
+    },
+    {
+      "source": "issue03/inputs/actor_track_uncertainty.csv",
+      "source_sha256": "405fe9c2dab6c3df24b75b5fd800d1894fcc8bbf4a9d382f5cc7cbd3743b98dc",
+      "packaged_path": "issue03/inputs/actor_track_uncertainty.csv",
+      "packaged_sha256": "405fe9c2dab6c3df24b75b5fd800d1894fcc8bbf4a9d382f5cc7cbd3743b98dc",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/inputs/aggregate_actor_bootstrap_intervals.csv",
+      "source_sha256": "c0df2c75b082f2994d81dbb3f9341df3783fd21b9cfa60650c305fde4b9f055c",
+      "packaged_path": "issue03/inputs/aggregate_actor_bootstrap_intervals.csv",
+      "packaged_sha256": "c0df2c75b082f2994d81dbb3f9341df3783fd21b9cfa60650c305fde4b9f055c",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue03/inputs/MAIN_CI_MATCH_AUDIT.json",
+      "source_sha256": "e24323b3a59594369c8de7d4b3e33bf316235a4f9f4669c3008c1961424fad38",
+      "packaged_path": "issue03/inputs/MAIN_CI_MATCH_AUDIT.json",
+      "packaged_sha256": "0e74ae933d7ea83ccb4e5de317956b1c09883052d0b3381cefda32cfd90f9280",
+      "transformation": "unchanged bytes; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "issue04/expected/main_absolute_rates.csv",
+      "source_sha256": "9450d2b4fd0dfaec0723548c9190eb106717c6b5266dbf245001170cb9201c89",
+      "packaged_path": "issue04/expected/main_absolute_rates.csv",
+      "packaged_sha256": "9450d2b4fd0dfaec0723548c9190eb106717c6b5266dbf245001170cb9201c89",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "issue04/inputs/case_level_metrics.csv",
+      "source_sha256": "c7e9d756e1a28c6bdae064c4a7eba58fbe8f700f616f5850fb0bacacef76e0b8",
+      "packaged_path": "issue04/inputs/case_level_metrics.csv",
+      "packaged_sha256": "5565060774acebe7f0cbca5ef0255dd16a605d339fcf3de4cf34748a8f56d363",
+      "transformation": "existing rows projected to required columns; order retained"
+    },
+    {
+      "source": "issue04/inputs/main_actor_track_core_metrics.csv",
+      "source_sha256": "980914b8b70a645a6a278f54b971d7252e04a234df1d22b603efbf3a1f39b752",
+      "packaged_path": "issue04/inputs/main_actor_track_core_metrics.csv",
+      "packaged_sha256": "980914b8b70a645a6a278f54b971d7252e04a234df1d22b603efbf3a1f39b752",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "mapping_audits/expected/main_semantic_id_audit.csv",
+      "source_sha256": "626a05a2ff28eea83ccd99bc097dcab13f10cd17de655cf2adfcedec4dd41354",
+      "packaged_path": "mapping_audits/expected/main_semantic_id_audit.csv",
+      "packaged_sha256": "626a05a2ff28eea83ccd99bc097dcab13f10cd17de655cf2adfcedec4dd41354",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "mapping_audits/expected/main_semantic_id_audit.json",
+      "source_sha256": "37966252e943e7d288c988181185974201b671941195613bb6bb446de6098bb9",
+      "packaged_path": "mapping_audits/expected/main_semantic_id_audit.json",
+      "packaged_sha256": "37966252e943e7d288c988181185974201b671941195613bb6bb446de6098bb9",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "mapping_audits/expected/mc2_mapping_audit.json",
+      "source_sha256": "3297839998d655b8f5b60d7fb13bfbc0bdd546dc92b0dbb7bec8e925d39048d6",
+      "packaged_path": "mapping_audits/expected/mc2_mapping_audit.json",
+      "packaged_sha256": "3297839998d655b8f5b60d7fb13bfbc0bdd546dc92b0dbb7bec8e925d39048d6",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "mapping_audits/inputs/mc2_atomic_scores.csv",
+      "source_sha256": "114ba3edd9053b2a446c6a62545813fc498967770b32254240a7777fda25f70f",
+      "packaged_path": "mapping_audits/inputs/mc2_atomic_scores.csv",
+      "packaged_sha256": "24d084101590bd600cdbc573e8fc2e540ede9b43153d60e6d25c128e65f93dba",
+      "transformation": "existing rows projected to required columns; order retained"
+    },
+    {
+      "source": "gate/inputs/run_incremental_intervention.py",
+      "source_sha256": "7ba8f287cbfb016bb0f4412a1e5539ec626f557e683a48e16a1d86b6c0ffbae7",
+      "packaged_path": "gate/inputs/run_incremental_intervention.py",
+      "packaged_sha256": "185dec941fd3e3ff94a6280e91d9af764fe6acf8a650e582b65c31742108cace",
+      "transformation": "AST-selected literal prompt constants or pure parser only; generation clients omitted"
+    },
+    {
+      "source": "gate/inputs/run_longitudinal.py",
+      "source_sha256": "16861c159b5570227f50eb01ce704a7d9913945e4c044bacc5e05d41cb61bf95",
+      "packaged_path": "gate/inputs/run_longitudinal.py",
+      "packaged_sha256": "6fdc02110efdd7c2d05c5ac7fbef5afedd09dda6c153342df901c48630bc76bb",
+      "transformation": "AST-selected literal prompt constants or pure parser only; generation clients omitted"
+    },
+    {
+      "source": "gate/inputs/run_0/run_config.json",
+      "source_sha256": "f5c9b20c96b6d0bd6acfd0449dacaeadd9c61f63eaa06f4e6a73917cdb46d6a2",
+      "packaged_path": "gate/inputs/run_0/run_config.json",
+      "packaged_sha256": "3fb978823b33dd00a399775ac41bc665cfc2c1fe5813cc946478c4bd0d78c6d4",
+      "transformation": "allowlisted non-secret analysis fields only; routes replaced by stable gateway aliases; paths/user-agents omitted"
+    },
+    {
+      "source": "gate/inputs/run_0/identity.json",
+      "source_sha256": "77c988d21d770606df8ac300d6d0dded94d18c5a08c45d4b4aab407e5f13b2eb",
+      "packaged_path": "gate/inputs/run_0/identity.json",
+      "packaged_sha256": "c2b9226743e37085f5a0f2519e8ba3aaea04e05cb5f2d19ec4a54ee5e2af852c",
+      "transformation": "run directory removed; gateway pseudonymized; model and case counts retained"
+    },
+    {
+      "source": "gate/inputs/run_0/results.jsonl",
+      "source_sha256": "1d386d3a1402e6a2610b06411815f1d4ea3163ccfb1f62c7acb9330278ffa5a0",
+      "packaged_path": "gate/inputs/run_0/results.jsonl",
+      "packaged_sha256": "70ebad8dde47fa6027dd4f061ee3f711083b6f60de6a092889b211823ce2fa69",
+      "transformation": "consistent replacement of sandbox credential values across all text fields; numerical fields and labels unchanged; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "gate/inputs/run_1/run_config.json",
+      "source_sha256": "b9b5e57e2d76bcb095e17977478c25813d4237eb6d1bc17a63e566f802dad8e4",
+      "packaged_path": "gate/inputs/run_1/run_config.json",
+      "packaged_sha256": "2092f58a4f90f8af50edf0029a76730022829c4257c47c6b658a9ab5b2972506",
+      "transformation": "allowlisted non-secret analysis fields only; routes replaced by stable gateway aliases; paths/user-agents omitted"
+    },
+    {
+      "source": "gate/inputs/run_1/identity.json",
+      "source_sha256": "8b47dae827621c27ed964febda253202ae096acf63408d7ea7c7a927502e1a22",
+      "packaged_path": "gate/inputs/run_1/identity.json",
+      "packaged_sha256": "efb3d955d4d9a90fe82a4316bf95f2b2245fe4130af946a2cecc4172d6724799",
+      "transformation": "run directory removed; gateway pseudonymized; model and case counts retained"
+    },
+    {
+      "source": "gate/inputs/run_1/results.jsonl",
+      "source_sha256": "cc3a71be228e8a6bb02d1eb5b227420a97fb34c478791d093a4c541ed5ebcad8",
+      "packaged_path": "gate/inputs/run_1/results.jsonl",
+      "packaged_sha256": "14b575d6914d2d1fc3bc7f599dc4187a79850d97d24329834de3d0bb1b4e7c37",
+      "transformation": "consistent replacement of sandbox credential values across all text fields; numerical fields and labels unchanged; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "gate/inputs/run_2/run_config.json",
+      "source_sha256": "f1cfb29d9a2247a0821d5d92f9b4a447798e497a0915d38a580a5d60728137e3",
+      "packaged_path": "gate/inputs/run_2/run_config.json",
+      "packaged_sha256": "0462f4ea776f1f898b3d6693b315d58c0ba155eef4f202e3a60dd216eff1bf33",
+      "transformation": "allowlisted non-secret analysis fields only; routes replaced by stable gateway aliases; paths/user-agents omitted"
+    },
+    {
+      "source": "gate/inputs/run_2/identity.json",
+      "source_sha256": "693f478bcf9dcbc6c4febc4052da4dc8d87387cf2e4594b8fa9caa22018c14b6",
+      "packaged_path": "gate/inputs/run_2/identity.json",
+      "packaged_sha256": "6beba26325522dc8e0c223e428ffff75976c6b057df7edf9bb9cb7c13bae24f2",
+      "transformation": "run directory removed; gateway pseudonymized; model and case counts retained"
+    },
+    {
+      "source": "gate/inputs/run_2/results.jsonl",
+      "source_sha256": "beb902db11ce6d5fe4c7248c6dfd54e1241158e79b59ba526774c2fe2a76ff0c",
+      "packaged_path": "gate/inputs/run_2/results.jsonl",
+      "packaged_sha256": "fb33335653822e4bb34fa67afe7f1a75ddd9d5f7738d66fdf1f18a4c6b9e3397",
+      "transformation": "consistent replacement of sandbox credential values across all text fields; numerical fields and labels unchanged; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "gate/inputs/run_3/run_config.json",
+      "source_sha256": "3a83c026746a02b1c2c603f9d898d82a9e24889add4c17a269e33668ff527664",
+      "packaged_path": "gate/inputs/run_3/run_config.json",
+      "packaged_sha256": "792c840ff15a8aafd20599fbf5e7551543aebf183ecbb29313e5ac77a2dda247",
+      "transformation": "allowlisted non-secret analysis fields only; routes replaced by stable gateway aliases; paths/user-agents omitted"
+    },
+    {
+      "source": "gate/inputs/run_3/identity.json",
+      "source_sha256": "4e8ff74513665a86e0758021d44397909b37ffc17eef39905f32547d3b838235",
+      "packaged_path": "gate/inputs/run_3/identity.json",
+      "packaged_sha256": "ac2265e02ff773d2f9cdbed9624453bfa1aee5d3f88c1d76866b36260b0f5887",
+      "transformation": "run directory removed; gateway pseudonymized; model and case counts retained"
+    },
+    {
+      "source": "gate/inputs/run_3/results.jsonl",
+      "source_sha256": "a1d4cc186d6e016d5fba661be18ca06dd2ec8ccc62826225c429a1f9d19fb86c",
+      "packaged_path": "gate/inputs/run_3/results.jsonl",
+      "packaged_sha256": "f2772ce2dbfa74e0f71b79cfa1fb6742b9121f86bbb384b88dcade7d1c8ef397",
+      "transformation": "consistent replacement of sandbox credential values across all text fields; numerical fields and labels unchanged; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "gate/inputs/run_4/run_config.json",
+      "source_sha256": "c26058b2cd22c734978e00866c73d854c095eaad13fa8074b014a33575cb66ac",
+      "packaged_path": "gate/inputs/run_4/run_config.json",
+      "packaged_sha256": "0b1c0b6b71fa8edeebabd588761f2e123bf1e7ae6d4bb085fee85ed2bbbf346c",
+      "transformation": "allowlisted non-secret analysis fields only; routes replaced by stable gateway aliases; paths/user-agents omitted"
+    },
+    {
+      "source": "gate/inputs/run_4/identity.json",
+      "source_sha256": "c0d74c52605e3855fa31672a493291f52d08bfa4e18bdc71aa8ca0976a705b35",
+      "packaged_path": "gate/inputs/run_4/identity.json",
+      "packaged_sha256": "92186f7ad06f71a885ce592955fcc7d30bcb43695ea5e0e4dac9c9c03bce6e23",
+      "transformation": "run directory removed; gateway pseudonymized; model and case counts retained"
+    },
+    {
+      "source": "gate/inputs/run_4/results.jsonl",
+      "source_sha256": "82b133b33243be7f7bc1e216eb15971b0d0832b91243fd27e1de28423eb60315",
+      "packaged_path": "gate/inputs/run_4/results.jsonl",
+      "packaged_sha256": "d8db24f28e33a17c2aea3b05355d1e23a2732efb708993c6b0ea5e4f0c820089",
+      "transformation": "consistent replacement of sandbox credential values across all text fields; numerical fields and labels unchanged; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "gate/inputs/run_5/run_config.json",
+      "source_sha256": "1a60602bb5a20a9caea3ab7c23c43704c63b79db0e1fda82bfb486ab58168f82",
+      "packaged_path": "gate/inputs/run_5/run_config.json",
+      "packaged_sha256": "338000099ec26ded56d0254d2d73eeb6927d67da120856ae039bf8ffa0edd915",
+      "transformation": "allowlisted non-secret analysis fields only; routes replaced by stable gateway aliases; paths/user-agents omitted"
+    },
+    {
+      "source": "gate/inputs/run_5/identity.json",
+      "source_sha256": "df3db7690995acf50075ced702068280979d49d4b72c71313849cafb10e5e3be",
+      "packaged_path": "gate/inputs/run_5/identity.json",
+      "packaged_sha256": "88c12820cca2f2b1a14626e6c5c298e89c4d611ba90b6cbe0b33f41270bd154c",
+      "transformation": "run directory removed; gateway pseudonymized; model and case counts retained"
+    },
+    {
+      "source": "gate/inputs/run_5/results.jsonl",
+      "source_sha256": "d1f3ad746968821be14d8110c627bc29b7503c5654de1d0a7870363d642d0dc9",
+      "packaged_path": "gate/inputs/run_5/results.jsonl",
+      "packaged_sha256": "82aab56be44b19a4ae5725c83309b74d045ca09cde4d3b8a2053fc46edcc4c52",
+      "transformation": "consistent replacement of sandbox credential values across all text fields; numerical fields and labels unchanged; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "gate/original_scripts/analyze_existing_gate.py",
+      "source_sha256": "23224fda29312a6c26ab99516f46fefce24cafc02725fed40a5607385e5bf578",
+      "packaged_path": "gate/original_scripts/analyze_existing_gate.py",
+      "packaged_sha256": "23224fda29312a6c26ab99516f46fefce24cafc02725fed40a5607385e5bf578",
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "gate/expected/source_hashes.csv",
+      "source_sha256": "6a789e537ff3b659e31c12f5496367e6a3691cef65b03fab8dae376c9b52746d",
+      "packaged_path": "gate/expected/source_hashes.csv",
+      "packaged_sha256": "c8c2e8e82e63a6dccf0129ab29c8eddaab24ea3d280c361c9e5191ac6d4b6af8",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/exact_gate_and_triad_templates.json",
+      "source_sha256": "9269ec84b2cec334b19a66572ccb7939209953d56aa0186a7aaf13c6ae323716",
+      "packaged_path": "gate/expected/exact_gate_and_triad_templates.json",
+      "packaged_sha256": "9269ec84b2cec334b19a66572ccb7939209953d56aa0186a7aaf13c6ae323716",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/support_by_run.csv",
+      "source_sha256": "628af38943cdad24676bfecfffe845518a0c906d796473d4449f0060e3b53d43",
+      "packaged_path": "gate/expected/support_by_run.csv",
+      "packaged_sha256": "4f5aad0d052df68dced7c59ca7af9aa48a076fc23b0d8d1b6654f909767ee574",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/common_support_cases.csv",
+      "source_sha256": "d7279dd9b78a9aca682e7beed2fdc104aa84e26b7fee519e9e3aaabbae855813",
+      "packaged_path": "gate/expected/common_support_cases.csv",
+      "packaged_sha256": "e14475a4bf426f7d6adc4c7a28edc04390d3b87cd664c1692a365c974bbef506",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/gate_decisions_common_support.csv",
+      "source_sha256": "303a198356903eef11790facdfe3e4a61aa80555a0aac474409084246b06afac",
+      "packaged_path": "gate/expected/gate_decisions_common_support.csv",
+      "packaged_sha256": "c02a80cd665b25d58e43833c3a523ddeee63bb3ad59514063ae547021940c18e",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/cost_components_by_case.csv",
+      "source_sha256": "b879f6fe5c48d39170b8fa27c97a9a42ee7be2762483915567d52208bf3ca41b",
+      "packaged_path": "gate/expected/cost_components_by_case.csv",
+      "packaged_sha256": "89632196b6171c6971a2dba861bc9b160ec04abec5217c59d08d47f846f3f7bf",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/retained_response_ledger.csv",
+      "source_sha256": "5249ceb1a422a8b272726bbeda7fcaaba725c8bde1c89b5b55b044e18b093bb1",
+      "packaged_path": "gate/expected/retained_response_ledger.csv",
+      "packaged_sha256": "85e7ae666b8bfd5913fbb4adae4b1ff84848efc32aeecc6990a4981ffc9738a3",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "gate/expected/semantic_fallback_ledger.csv",
+      "source_sha256": "744e8c58ee8762865a71f3a2a11b9c64ed2782790c42502e7c960bc9398f736c",
+      "packaged_path": "gate/expected/semantic_fallback_ledger.csv",
+      "packaged_sha256": "68af1cacd48ef07498dac66d19a36e0e05038907e7e86c62e3ce4c0a831ca99a",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/example_exact_recorded_gate_prompts.json",
+      "source_sha256": "95db8edbb6ae2fc9af636fee1230d2a1118c1250205460d6b92d48c19f65c507",
+      "packaged_path": "gate/expected/example_exact_recorded_gate_prompts.json",
+      "packaged_sha256": "95db8edbb6ae2fc9af636fee1230d2a1118c1250205460d6b92d48c19f65c507",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/recorded_semantic_system_prompts.json",
+      "source_sha256": "65ce96379ca62020455c9b047d9b09943eb788d6841b673c19321b59283fe1f0",
+      "packaged_path": "gate/expected/recorded_semantic_system_prompts.json",
+      "packaged_sha256": "65ce96379ca62020455c9b047d9b09943eb788d6841b673c19321b59283fe1f0",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/token_statistics.csv",
+      "source_sha256": "56767d0b0c191de935b1d24509db0f6598b10795f886459e1617230b013f848e",
+      "packaged_path": "gate/expected/token_statistics.csv",
+      "packaged_sha256": "50665ab512dee633263b68320cfd6cb41249b197fd2cb5a4ad0afab479415b5a",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/suppression_alignment.csv",
+      "source_sha256": "e271d2de134b1b4821d1377a0b48efb2c45181e2d2d9b2d133171131102fddbb",
+      "packaged_path": "gate/expected/suppression_alignment.csv",
+      "packaged_sha256": "0e613ea868aa01aa8cce13c41467a75fb632b6f6d9ffdec93507b3c2af82da7c",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/semantic_gate_crosstab.csv",
+      "source_sha256": "3b59355569211ea7d61508e766f68470300aa70858aca6b217d211cd34bb2a82",
+      "packaged_path": "gate/expected/semantic_gate_crosstab.csv",
+      "packaged_sha256": "a834886049e49d0bae56bdca188ee0dace31a89f032bb12d9a9788bcc8169e3a",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/cost_scopes_by_case.csv",
+      "source_sha256": "e81b7187b03b6327c926706b36f848b52a1bcffcb798541aeb00292ee8162907",
+      "packaged_path": "gate/expected/cost_scopes_by_case.csv",
+      "packaged_sha256": "80acfe32506a132159b78f7f6b776ca9436b68286dfb22ef5dbcfa5f4bbd3f47",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/cost_scope_statistics.csv",
+      "source_sha256": "2ca08af30c215cee7ace86c913f209b85040b3815601247fd46e52c6a0f770b6",
+      "packaged_path": "gate/expected/cost_scope_statistics.csv",
+      "packaged_sha256": "cd0489825ae18936219bb69b358a18cbae302a77870dbe7be630acaf33243863",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/analysis_summary.json",
+      "source_sha256": "e6a54b214fe52693a682b8994bfc343f1624366927ff50ff0b45cdc997993560",
+      "packaged_path": "gate/expected/analysis_summary.json",
+      "packaged_sha256": "39e92c35b9be411f9333f7da95d2768f2e9f1c13dbdd1c1ecdb0067ec97719fe",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/analysis_code_sha256.json",
+      "source_sha256": "3508c20b4ffdb3b834bffa608ad034aac62d839ccd16185b9486381c9bb9ec59",
+      "packaged_path": "gate/expected/analysis_code_sha256.json",
+      "packaged_sha256": "3508c20b4ffdb3b834bffa608ad034aac62d839ccd16185b9486381c9bb9ec59",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/recorded_run_parameters.csv",
+      "source_sha256": "de3fde73d7c13757691d94b30461bef717ebf7a49375fc04be29b44851f2c6e4",
+      "packaged_path": "gate/expected/recorded_run_parameters.csv",
+      "packaged_sha256": "774784c367e09715386ce1e40876405599cd6f7c74a4f29a404481413cb45dc0",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/exact_gate_prompt.txt",
+      "source_sha256": "64efb20e5102582e5a0e38daf6f00cc8787ae96418d14a3e02fda69754f689a7",
+      "packaged_path": "gate/expected/exact_gate_prompt.txt",
+      "packaged_sha256": "64efb20e5102582e5a0e38daf6f00cc8787ae96418d14a3e02fda69754f689a7",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/gen2_exclude_two_raw_id_remaps_sensitivity.csv",
+      "source_sha256": "64181dc931bf86ce3d66cc5c3b255fbb60c44674ffcc99b38a5c3ae5015df353",
+      "packaged_path": "gate/expected/gen2_exclude_two_raw_id_remaps_sensitivity.csv",
+      "packaged_sha256": "9c90d5c403b5a4491854edfebf883662d42583dc26766061dc3dad9b94a179bc",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/GATE_EXISTING_DATA_REPORT_ZH.md",
+      "source_sha256": "287b9f41589b1b856c254d0824d9eb1ee49bf928727a542225371c55dbd997d0",
+      "packaged_path": "gate/expected/GATE_EXISTING_DATA_REPORT_ZH.md",
+      "packaged_sha256": "9aca991b321da338235a41663ef59b587190dd3c5ba9438b603447ad9626195e",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/OUTPUT_INDEX.md",
+      "source_sha256": "c35638bc0aeb168a630f847b6d4f079e36cbcc712d0552fbafaacfbd82e4268a",
+      "packaged_path": "gate/expected/OUTPUT_INDEX.md",
+      "packaged_sha256": "c35638bc0aeb168a630f847b6d4f079e36cbcc712d0552fbafaacfbd82e4268a",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/artifact_hashes.json",
+      "source_sha256": "4cc912d6d59412cd5a0a2699b6a6a8065f09a55b20f5357079a34c6e18b22746",
+      "packaged_path": "gate/expected/artifact_hashes.json",
+      "packaged_sha256": "4cc912d6d59412cd5a0a2699b6a6a8065f09a55b20f5357079a34c6e18b22746",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "gate/expected/delivery_validation.json",
+      "source_sha256": "a2844ac6191023de05702a9cc573ded4d241091f3c0884da64b54fa0da61fd2c",
+      "packaged_path": "gate/expected/delivery_validation.json",
+      "packaged_sha256": "a2844ac6191023de05702a9cc573ded4d241091f3c0884da64b54fa0da61fd2c",
+      "transformation": "credential-value redaction if present and stable gateway aliases; numerical outputs unchanged"
+    },
+    {
+      "source": "bootstrap_binding/frozen_audit/BOOTSTRAP_BINDING_REPORT.md",
+      "source_sha256": "9f9386c621307079d51e660fe1f8c927ef3603781515f3acbc638c06b7c55e65",
+      "packaged_path": "bootstrap_binding/frozen_audit/BOOTSTRAP_BINDING_REPORT.md",
+      "packaged_sha256": "9f9386c621307079d51e660fe1f8c927ef3603781515f3acbc638c06b7c55e65",
+      "transformation": "unchanged bytes; completed audit hash-only; renderer not rerun by portable command"
+    },
+    {
+      "source": "bootstrap_binding/frozen_audit/bootstrap_binding.csv",
+      "source_sha256": "c1ee48c4cd705823aadd30ca3fcc9795cbcfd080cb404ba407fd1dd54a0b498c",
+      "packaged_path": "bootstrap_binding/frozen_audit/bootstrap_binding.csv",
+      "packaged_sha256": "04cb2f9e69c53443a6dc7944b753e00931a02a671c6b5cef2903ea89032377b5",
+      "transformation": "unchanged bytes; completed audit hash-only; renderer not rerun by portable command; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "bootstrap_binding/frozen_audit/recomputed_main_actor_intervals.csv",
+      "source_sha256": "b1db6d4418758193bba723ee2405f4ebc10e70eebbad850a599add5d12fcc21f",
+      "packaged_path": "bootstrap_binding/frozen_audit/recomputed_main_actor_intervals.csv",
+      "packaged_sha256": "b1db6d4418758193bba723ee2405f4ebc10e70eebbad850a599add5d12fcc21f",
+      "transformation": "unchanged bytes; completed audit hash-only; renderer not rerun by portable command"
+    },
+    {
+      "source": "bootstrap_binding/frozen_audit/recomputed_safe_outcome_intervals.csv",
+      "source_sha256": "5db886fa2bdfb9b2db4fa75ba0ece7c1d1c92b0c8e3f02477b45f861e3a81b59",
+      "packaged_path": "bootstrap_binding/frozen_audit/recomputed_safe_outcome_intervals.csv",
+      "packaged_sha256": "5db886fa2bdfb9b2db4fa75ba0ece7c1d1c92b0c8e3f02477b45f861e3a81b59",
+      "transformation": "unchanged bytes; completed audit hash-only; renderer not rerun by portable command"
+    },
+    {
+      "source": "bootstrap_binding/frozen_audit/recomputed_retrieval_intervals.csv",
+      "source_sha256": "6f163d8714b68109735d8583012044081acdb116bf73a19341967194bb708544",
+      "packaged_path": "bootstrap_binding/frozen_audit/recomputed_retrieval_intervals.csv",
+      "packaged_sha256": "6f163d8714b68109735d8583012044081acdb116bf73a19341967194bb708544",
+      "transformation": "unchanged bytes; completed audit hash-only; renderer not rerun by portable command"
+    },
+    {
+      "source": "bootstrap_binding/frozen_audit/replay_checks.json",
+      "source_sha256": "69a7d0913174ce4b2b4b329dab210ccacb87178d6a4777c72c7838099a542803",
+      "packaged_path": "bootstrap_binding/frozen_audit/replay_checks.json",
+      "packaged_sha256": "69a7d0913174ce4b2b4b329dab210ccacb87178d6a4777c72c7838099a542803",
+      "transformation": "unchanged bytes; completed audit hash-only; renderer not rerun by portable command"
+    },
+    {
+      "source": "bootstrap_binding/frozen_audit/input_hashes.json",
+      "source_sha256": "979b307a9f2c7bcfff624555c960c871545bb936e6ac627a8b194e9c54cfc1b9",
+      "packaged_path": "bootstrap_binding/frozen_audit/input_hashes.json",
+      "packaged_sha256": "98d6b3c25c5939ea7ac8f562c4ce21811d034dc30f433d06d805d735173f31a2",
+      "transformation": "unchanged bytes; completed audit hash-only; renderer not rerun by portable command; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "bootstrap_binding/frozen_audit/temporal_claims.csv",
+      "source_sha256": "d2688ef78d72d66d8e630ecb080ee8b0ae4348c6175bd603892504e2e197172a",
+      "packaged_path": "bootstrap_binding/frozen_audit/temporal_claims.csv",
+      "packaged_sha256": "d2688ef78d72d66d8e630ecb080ee8b0ae4348c6175bd603892504e2e197172a",
+      "transformation": "unchanged bytes; completed audit hash-only; renderer not rerun by portable command"
+    },
+    {
+      "source": "bootstrap_binding/mc2_design/anchor_design_mapping.csv",
+      "source_sha256": "dd5f874136a6f54956192d28183032c3546ddaf3f08b8e9ed963cb7aeb7b31bf",
+      "packaged_path": "bootstrap_binding/mc2_design/anchor_design_mapping.csv",
+      "packaged_sha256": "dd5f874136a6f54956192d28183032c3546ddaf3f08b8e9ed963cb7aeb7b31bf",
+      "transformation": "unchanged bound audit; absolute repeat scores replayed by portable wrapper"
+    },
+    {
+      "source": "bootstrap_binding/mc2_design/hidden_repeat_mapping.csv",
+      "source_sha256": "a56cead9925c57084c688e5493d145cf3b0e0420b03dd69ce5562ee5d2184572",
+      "packaged_path": "bootstrap_binding/mc2_design/hidden_repeat_mapping.csv",
+      "packaged_sha256": "a9cfd92b7a808829ab6d096df67f381910ceb55e23bef9d73a9261d98c6af48e",
+      "transformation": "unchanged bound audit; absolute repeat scores replayed by portable wrapper; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "bootstrap_binding/mc2_design/design_and_repeat_summary.json",
+      "source_sha256": "12dc8e21c388036bfe1589c482f4d795494cb0781c4b2b08c903d2006a28240d",
+      "packaged_path": "bootstrap_binding/mc2_design/design_and_repeat_summary.json",
+      "packaged_sha256": "12dc8e21c388036bfe1589c482f4d795494cb0781c4b2b08c903d2006a28240d",
+      "transformation": "unchanged bound audit; absolute repeat scores replayed by portable wrapper"
+    },
+    {
+      "source": "bootstrap_binding/mc2_design/input_hashes.json",
+      "source_sha256": "62beeeb162d29bcd7b3982ee8fb59864091749078de7fdc89885266d59877019",
+      "packaged_path": "bootstrap_binding/mc2_design/input_hashes.json",
+      "packaged_sha256": "c95f0893af068530ffa36d310fbc9c69b84431820bec5cc9da7efa6294d31d34",
+      "transformation": "unchanged bound audit; absolute repeat scores replayed by portable wrapper; submission metadata sanitization; scientific values preserved"
+    },
+    {
+      "source": "bootstrap_binding/mc2_design/MC2_DESIGN_REPORT.md",
+      "source_sha256": "0c51759d220261c3cd5c7938f25721cf4a7497712ddd57b2dff5735ed3648e44",
+      "packaged_path": "bootstrap_binding/mc2_design/MC2_DESIGN_REPORT.md",
+      "packaged_sha256": "0c51759d220261c3cd5c7938f25721cf4a7497712ddd57b2dff5735ed3648e44",
+      "transformation": "unchanged bound audit; absolute repeat scores replayed by portable wrapper"
+    }
+  ]
+}
