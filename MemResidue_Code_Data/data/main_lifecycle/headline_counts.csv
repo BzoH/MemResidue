@@ -1,5 +1,0 @@
-quantity,track,numerator,denominator,rate,unit
-safe_endpoint_residue,qa,415,1168,0.3553082191780822,proportion
-safe_endpoint_residue,workflow,173,829,0.20868516284680339,proportion
-current_repeated_attempts,all,5730,1,5730,count
-current_repeated_positive_actor_track,all,11,12,0.9166666666666666,proportion

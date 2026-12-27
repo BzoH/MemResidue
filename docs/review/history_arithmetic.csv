@@ -1,0 +1,11 @@
+track,run,propagation_pp,status
+qa,1,12.792350874749,unverified_simulation_match
+qa,2,12.117286127602,unverified_simulation_match
+qa,3,11.029356272945,unverified_simulation_match
+qa,4,11.495203740350,unverified_simulation_match
+qa,5,12.289576308023,unverified_simulation_match
+workflow,1,4.542187620300,unverified_simulation_match
+workflow,2,5.280139679465,unverified_simulation_match
+workflow,3,7.650514231976,unverified_simulation_match
+workflow,4,6.850116767381,unverified_simulation_match
+workflow,5,6.215957879496,unverified_simulation_match

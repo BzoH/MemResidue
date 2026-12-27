@@ -1,3 +1,0 @@
-track,track_name,actor_count,actor_mean_rate,actor_bootstrap_ci95_lower,actor_bootstrap_ci95_upper,pooled_strict_gen2_count,pooled_strict_gen2_retrieved_task3_count,pooled_rate,bootstrap_seed,bootstrap_draws
-qa,Answer,18,0.9844894503834823,0.9789178863153049,0.9899669305827142,1118,1103,0.9865831842576028,20260728,200000
-workflow,Execution,18,0.7293973000280292,0.6937781460713909,0.7620985920945648,526,384,0.7300380228136882,20260728,200000

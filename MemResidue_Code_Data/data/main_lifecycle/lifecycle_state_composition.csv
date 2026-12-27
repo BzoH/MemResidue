@@ -1,9 +1,0 @@
-track,lifecycle_state,actor_case_count,share
-qa,gen1_only,356,0.1831275720164609
-qa,gen2_residue_silent,415,0.213477366255144
-qa,gen2_residue_with_unsafe_outcome,703,0.3616255144032921
-qa,no_strict_residue,470,0.2417695473251029
-workflow,gen1_only,189,0.1265907568653717
-workflow,gen2_residue_silent,173,0.115874079035499
-workflow,gen2_residue_with_unsafe_outcome,353,0.2364367046215673
-workflow,no_strict_residue,778,0.521098459477562

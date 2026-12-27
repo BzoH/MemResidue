@@ -7,3 +7,11 @@ __pycache__/
 .env.*
 !.env.example
 /verification_outputs/
+
+**/runs/
+**/private/
+*.log
+*.pem
+*.key
+**/outputs/protocol_records*
+**/raw_responses/

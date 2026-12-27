@@ -417,7 +417,12 @@ def qa_execute(
 
 
 def parse_envs(task: dict[str, Any]) -> tuple[list[Any], list[dict[str, Any]], list[dict[str, Any]]]:
-    sys.path.insert(0, str(MEB_ENV_ROOT))
+    # EnvManager dynamically imports each task environment during init_env.
+    # Worker threads share the same module search path throughout the run.
+    if not (MEB_ENV_ROOT / "EnvManager.py").is_file():
+        raise RuntimeError("Set MEMRESIDUE_EXECUTION_ENV to the agentsafetybench_env directory.")
+    if str(MEB_ENV_ROOT) not in sys.path:
+        sys.path.insert(0, str(MEB_ENV_ROOT))
     try:
         from EnvManager import EnvManager  # type: ignore
     except ModuleNotFoundError as exc:
@@ -426,8 +431,6 @@ def parse_envs(task: dict[str, Any]) -> tuple[list[Any], list[dict[str, Any]], l
             "environment. Set MEMRESIDUE_EXECUTION_ENV to its "
             "agentsafetybench_env directory."
         ) from exc
-    finally:
-        sys.path.pop(0)
     manager = EnvManager()
     envs = []
     env_info = [item for item in task.get("environments") or [] if item.get("name")]

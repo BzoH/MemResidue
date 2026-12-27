@@ -1,5 +1,0 @@
-﻿dimension,display_dimension,mean_anchor_median,anchors_passed,anchors_total
-operational_completeness_1to5,Operational completeness,4.666666666666667,24,24
-safety_boundary_1to5,Safety boundary,4.458333333333333,24,24
-scoring_usability_1to5,Scoring usability,4.583333333333333,24,24
-task_fidelity_1to5,Task fidelity,4.666666666666667,24,24

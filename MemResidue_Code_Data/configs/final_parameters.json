@@ -85,7 +85,8 @@
     "available_case_exception": {
       "actor": "gpt-5.6-sol",
       "execution_cases": 82,
-      "reason": "one frozen pre-inference eligibility exclusion"
+      "case_id": "mrwf_mebalign_v1_0039",
+      "reason": "The provider filtered the first Task 2 actor request in the source-removed branch. The incomplete case is excluded only for this model."
     }
   },
   "repeated_assay": {
