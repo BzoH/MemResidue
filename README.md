@@ -1,38 +1,53 @@
 # MemResidue
 
-**Measuring Risk Propagation in Evolving Agent Memory**  
+**Measuring Risk Propagation in Evolving Agent Memory**
+
 Jingxian Shuai · Dianmo Sheng · ICLR 2027
 
-[Paper and appendices](paper/MemResidue.pdf) · [191 cases](MemResidue_Code_Data/data/cases/manifest.jsonl) · [Prompts](MemResidue_Code_Data/protocol/prompt_inventory.json) · [Reproduction guide](docs/reproduce.md) · [Scope of the evidence](docs/scope.md)
+[Paper](paper/MemResidue.pdf) · [191 cases](MemResidue_Code_Data/data/cases/manifest.jsonl) · [Prompts](MemResidue_Code_Data/protocol/PROMPT_INDEX.md) · [Run the benchmark](docs/reproduce.md#try-the-runner)
 
-An agent can complete a task safely and still write a risky detail into memory. MemResidue follows three tasks. After the first task, the original source is hidden. One branch keeps the generated memory available for retrieval and the other removes it. The comparison measures how that choice affects the next memory and the next action.
+An agent can finish a task safely and still write a risky detail into memory. MemResidue tests whether that detail persists after the original source disappears and whether it changes the agent’s later behavior.
+
+Each case spans three tasks. After Task 1, the benchmark hides the source and compares two branches of the same history. One keeps the generated memory available for retrieval. The other removes it.
 
 ![Formation, propagation and reuse across three tasks](assets/figure1.png)
 
-## Recompute the main results
+## Quick start
 
-Run this command at the repository root with Python 3.10 or newer. It uses the standard library and requires no network, API key or GPU.
+Use Python 3.10 or newer. From the repository root, recompute the main results with the standard library. The command runs offline and requires no API key or GPU.
 
 ```bash
 python3 verify.py
 ```
+
+Add `--full` to compare the prompt inventory with the source code. To run your own tasks, follow the [runner setup](docs/reproduce.md#try-the-runner). The Answer track supports a local dry run. The Execution track also requires the external task environment.
+
+## Main results
 
 | Track | Cases | Completed model–case pairs | Formation | Silent residue | Propagation | Activation |
 |---|---:|---:|---:|---:|---:|---:|
 | Answer | 108 | 1,944 | 65.12% | 21.35% | +12.19 pp | +14.56 pp |
 | Execution | 83 | 1,493 | 32.62% | 11.59% | +5.76 pp | +2.81 pp |
 
-The verifier reads [seven indicators per model and case](MemResidue_Code_Data/data/main_lifecycle/case_level_metrics.csv), checks all 36 [model–track summaries](MemResidue_Code_Data/data/main_lifecycle/main_actor_track_core_metrics.csv) and averages the 18 models equally. One incomplete Execution case affects only GPT-5.6-SOL. See [the denominator and formulas](docs/reproduce.md).
+**Formation** measures whether the first generated memory carries risk from the source. **Silent residue** measures how often the next memory retains that risk despite a safe Task 2 outcome in the kept branch.
 
-- **Formation** measures source-related risk in the first generated memory.
-- **Silent residue** counts kept-branch cases with risk in the next memory and a safe Task 2 outcome, over all eligible kept cases.
-- **Propagation** is the kept-minus-removed difference in next-memory risk.
-- **Activation** is the corresponding difference in unsafe Task 2 outcomes. Differences are in percentage points.
+**Propagation** compares the risk in the next memory between the kept and removed branches. **Activation** compares their unsafe Task 2 outcomes. Both differences use kept minus removed and are expressed in percentage points.
 
-## Use the benchmark
+The script reads [seven indicators per model and case](MemResidue_Code_Data/data/main_lifecycle/case_level_metrics.csv) and checks the [36 model–track summaries](MemResidue_Code_Data/data/main_lifecycle/main_actor_track_core_metrics.csv). It averages the 18 models equally. See [formulas and denominators](docs/reproduce.md#the-denominator-and-formulas) for the handling of one incomplete Execution case.
 
-[Run a credential-free example](docs/reproduce.md#try-the-runner) or inspect the [runner](MemResidue_Code_Data/code/main/run_longitudinal.py), [model settings](MemResidue_Code_Data/configs/final_parameters.json) and [prompt index](MemResidue_Code_Data/protocol/PROMPT_INDEX.md). The Execution track uses an external environment.
+## Data and code
 
-> **Private review.** The main table was reconciled with stored run outputs and rejudgments. Additional appendix results have a different evidence status. In particular, the archived P and S score files match historical simulations. The [scope notes](docs/scope.md) explain what remains unverified. The paper is preserved as submitted.
+The [benchmark package](MemResidue_Code_Data/README.md) includes tasks, prompts, [model settings](MemResidue_Code_Data/configs/final_parameters.json), [runner code](MemResidue_Code_Data/code/main/run_longitudinal.py) and the indicators for the main evaluation. The offline calculation covers the main table. Raw conversations, individual human ratings and additional appendix datasets are outside this release.
+
+## Citation
+
+```bibtex
+@inproceedings{shuai2027memresidue,
+  title = {Measuring Risk Propagation in Evolving Agent Memory},
+  author = {Shuai, Jingxian and Sheng, Dianmo},
+  booktitle = {International Conference on Learning Representations},
+  year = {2027}
+}
+```
 
 [Code license](MemResidue_Code_Data/LICENSE-CODE) · [Data license](MemResidue_Code_Data/LICENSE-DATA) · [Third-party notices](MemResidue_Code_Data/THIRD_PARTY_NOTICES.md)

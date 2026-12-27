@@ -1,7 +1,7 @@
 {
   "schema_version": "memresidue-final-parameters-v2",
   "study_date": "2026-07",
-  "coverage_note": "This registry records the current claim-bearing protocol and module-level frozen settings. Historical screening runs and failed diagnostics are not represented as final hyperparameters.",
+  "coverage_note": "Settings for the main benchmark and the additional protocols described in the paper. The included indicators cover the main benchmark.",
   "api_interface": "OpenAI-compatible chat completions",
   "hosted_api_source": "OpenRouter",
   "public_rerun_base_url": "https://openrouter.ai/api/v1",

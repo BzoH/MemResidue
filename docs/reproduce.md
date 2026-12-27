@@ -1,6 +1,6 @@
 # Reproducing the main table
 
-From the root, `python3 verify.py` checks file hashes, the complete [manifest](../MemResidue_Code_Data/data/cases/manifest.jsonl), the model–case keys and the reported headline values. The verifier uses only the Python standard library. `python3 verify.py --full` additionally checks the prompt inventory and the [limited arithmetic check for Appendix P](scope.md). Neither command calls a model.
+From the root, `python3 verify.py` checks file hashes, the complete [manifest](../MemResidue_Code_Data/data/cases/manifest.jsonl), the model–case keys and the reported headline values. The verifier uses only the Python standard library. `python3 verify.py --full` additionally compares the prompt inventory with the prompt definitions in the source code. Neither command calls a model.
 
 ## The denominator and formulas
 

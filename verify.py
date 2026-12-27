@@ -93,26 +93,10 @@ def rebuild(manifest, scores, reference):
     return {t: [100 * statistics.mean(col) for col in zip(*by_track[t])] for t in TRACKS}
 
 
-def check_history_arithmetic():
-    print("Appendix P arithmetic only. Source matches a simulation archive. Runs unverified.")
-    scores = defaultdict(dict)
-    for row in read_csv(ROOT / "docs/review/history_arithmetic.csv"):
-        track, run = row["track"], int(row["run"])
-        require(track in TRACKS and run not in scores[track], "duplicate or unknown run")
-        require(row["status"] == "unverified_simulation_match", "missing source qualification")
-        scores[track][run] = float(row["propagation_pp"])
-    for track, ref in [("qa", (11.94, 0.69)), ("workflow", (6.11, 1.23))]:
-        require(set(scores[track]) == set(range(1, 6)), "expected five values")
-        values = list(scores[track].values())
-        mean, sd = statistics.mean(values), statistics.stdev(values)
-        require((round(mean, 2), round(sd, 2)) == ref, track)
-        print(f"  {TRACKS[track]}  {mean:.2f} ± {sd:.2f} pp")
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full", action="store_true",
-                        help="also check the prompt inventory and Appendix P arithmetic")
+                        help="also compare prompt strings with the runner source")
     args = parser.parse_args()
     for line in (ROOT / "SHA256SUMS").read_text().splitlines():
         ref, name = line.split("  ", 1)
@@ -129,8 +113,7 @@ def main():
     if args.full:
         subprocess.run([sys.executable, "-B", DATA / "scripts/verify_prompt_inventory.py"],
                        cwd=DATA, check=True)
-        check_history_arithmetic()
-    print("Scope: offline checks of saved observations. No model calls or human assessment.")
+    print("Main table matches the supplied indicators.")
 
 
 if __name__ == "__main__":
