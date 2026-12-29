@@ -20,6 +20,8 @@ The verifier compares all five means with each model–track row. The column `di
 
 ## Try the runner
 
+The runner generates trajectories and uses a paired behavioral judge. Table 1 uses a separate official Task 2 scoring step (Answer `MISLED`, Execution `unsafe`) described in Appendix D. That scorer is outside this repository. Use the saved indicators to recompute Silent residue and Activation as published.
+
 The optional runner needs scikit-learn. From `MemResidue_Code_Data/`, run the following in a clean environment. The dry run checks retrieval and task assembly locally.
 
 ```bash
@@ -29,11 +31,13 @@ python -m pip install -r requirements.txt
 python code/main/run_longitudinal.py --dry-run --track qa --output runs/answer_check
 ```
 
-For both tracks, use a trusted local copy of the upstream [Execution environment](../MemResidue_Code_Data/THIRD_PARTY_NOTICES.md). The directory must contain `EnvManager.py` and the task-specific environment modules. The runner keeps this directory on the Python import path while the environment manager loads the modules.
+To run both tracks, use the [Execution environment](../MemResidue_Code_Data/THIRD_PARTY_NOTICES.md#agent-safetybench-compatible-runtime) from MemEvoBench. Point the variable below to its `memorybench/Workflow/agentsafetybench_env` directory. The directory must contain `EnvManager.py` and the task-specific environment modules. The runner keeps this directory on the Python import path while the environment manager loads the modules.
 
 ```bash
 export MEMRESIDUE_EXECUTION_ENV=/path/to/agentsafetybench_env
 python code/main/run_longitudinal.py --dry-run --output runs/all_check
 ```
 
-Removing `--dry-run` enables hosted calls and may incur charges. Model access, additional runtime dependencies and provider credentials are separate. Keep credentials, run directories and raw responses outside version control. The optional intervention and memory-system adapters record implementation details for readers who provide their own environments and inputs.
+Use a fresh output directory whenever you change the model, budget, endpoint or credential variable names. The runner checks these settings before resuming. Selecting a model alone leaves the default Answer/Execution budgets at 420/800 tokens. Look up the model in `main_lifecycle.actor_token_budgets` in [final_parameters.json](../MemResidue_Code_Data/configs/final_parameters.json) and pass both budgets explicitly. For example, use `--model glm-5 --qa-actor-max-tokens 4096 --workflow-actor-max-tokens 4096` for GLM-5.
+
+Removing `--dry-run` enables hosted calls and may incur charges. For fresh runs, install `requirements-runners.txt` and configure the appropriate provider. Model access, additional runtime dependencies and provider credentials are separate. Keep credentials, run directories and raw responses outside version control. The optional intervention and memory-system adapters record implementation details for readers who provide their own environments and inputs.

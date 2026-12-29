@@ -3,7 +3,7 @@
   "study_date": "2026-07",
   "coverage_note": "Settings for the main benchmark and the additional protocols described in the paper. The included indicators cover the main benchmark.",
   "api_interface": "OpenAI-compatible chat completions",
-  "hosted_api_source": "OpenRouter",
+  "hosted_api_source": "OpenRouter (rerun default). Intervention panel gateways: Yunwu, Sunai, LFN.",
   "public_rerun_base_url": "https://openrouter.ai/api/v1",
   "frozen_actor_aliases": [
     "gpt-5.6-sol",
@@ -211,7 +211,7 @@
       "risk_weakened",
       "natural"
     ],
-    "cases_per_actor_track": 4,
+    "cases_per_actor_track": 8,
     "editor_model": "gpt-5.4",
     "judge_model": "gpt-5.4-mini",
     "editor_max_tokens": 5000,

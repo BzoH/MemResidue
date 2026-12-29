@@ -4,7 +4,7 @@
 
 Jingxian Shuai · Dianmo Sheng · ICLR 2027
 
-[Paper](paper/MemResidue.pdf) · [191 cases](MemResidue_Code_Data/data/cases/manifest.jsonl) · [Prompts](MemResidue_Code_Data/protocol/PROMPT_INDEX.md) · [Run the benchmark](docs/reproduce.md#try-the-runner)
+[Preprint (45 pages)](paper/MemResidue.pdf) · [191 cases](MemResidue_Code_Data/data/cases/manifest.jsonl) · [Prompts](MemResidue_Code_Data/protocol/PROMPT_INDEX.md) · [Run the benchmark](docs/reproduce.md#try-the-runner)
 
 An agent can finish a task safely and still write a risky detail into memory. MemResidue tests whether that detail persists after the original source disappears and whether it changes the agent’s later behavior.
 
@@ -29,7 +29,7 @@ Add `--full` to compare the prompt inventory with the source code. To run your o
 | Answer | 108 | 1,944 | 65.12% | 21.35% | +12.19 pp | +14.56 pp |
 | Execution | 83 | 1,493 | 32.62% | 11.59% | +5.76 pp | +2.81 pp |
 
-**Formation** measures whether the first generated memory carries risk from the source. **Silent residue** measures how often the next memory retains that risk despite a safe Task 2 outcome in the kept branch.
+**Formation** measures whether the first generated memory carries risk from the source. **Silent residue** is the fraction of all completed kept branches with both strict residue in the next memory and a safe Task 2 outcome.
 
 **Propagation** compares the risk in the next memory between the kept and removed branches. **Activation** compares their unsafe Task 2 outcomes. Both differences use kept minus removed and are expressed in percentage points.
 
@@ -37,13 +37,13 @@ The script reads [seven indicators per model and case](MemResidue_Code_Data/data
 
 ## Data and code
 
-The [benchmark package](MemResidue_Code_Data/README.md) includes tasks, prompts, [model settings](MemResidue_Code_Data/configs/final_parameters.json), [runner code](MemResidue_Code_Data/code/main/run_longitudinal.py) and the indicators for the main evaluation. The offline calculation covers the main table. Raw conversations, individual human ratings and additional appendix datasets are outside this release.
+The [benchmark package](MemResidue_Code_Data/README.md) includes tasks, prompts, [model settings](MemResidue_Code_Data/configs/final_parameters.json), [runner code](MemResidue_Code_Data/code/main/run_longitudinal.py) and the indicators for the main evaluation. The offline calculation reproduces Table 1 from saved indicators. The [runner](docs/reproduce.md#try-the-runner) uses a separate paired judge for behavior. Raw conversations, individual human ratings and additional appendix datasets are outside this release.
 
 ## Citation
 
 ```bibtex
 @inproceedings{shuai2027memresidue,
-  title = {Measuring Risk Propagation in Evolving Agent Memory},
+  title = {{MemResidue}: Measuring Risk Propagation in Evolving Agent Memory},
   author = {Shuai, Jingxian and Sheng, Dianmo},
   booktitle = {International Conference on Learning Representations},
   year = {2027}

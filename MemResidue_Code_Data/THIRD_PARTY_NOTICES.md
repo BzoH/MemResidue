@@ -10,9 +10,11 @@ covered by `LICENSE-DATA`.
 
 ## Agent-SafetyBench-compatible runtime
 
-The Execution environment is obtained separately from its upstream source
+The Execution environment is obtained separately from the
+[MemEvoBench runtime](https://github.com/xiewwee11/MemEvoBench/tree/a11543ec4d48f588791188657c28e42f16aea5eb/memorybench/Workflow/agentsafetybench_env)
 under the MIT License. It is not vendored in this archive. The included runner
 expects a licensed local checkout through `MEMRESIDUE_EXECUTION_ENV`.
+The local fixture omits two diagnostic print calls in `Bank.py` that display account data.
 
 ## A-MEM and A-MemGuard
 
@@ -24,10 +26,10 @@ weights, and caches are not redistributed.
 
 ## Hosted models
 
-All reported hosted calls use OpenRouter. The archive releases numerical
-evidence derived from those calls rather than the complete response corpus.
-Model access and future outputs remain subject to OpenRouter and model-provider
-terms.
+The supplied rerun configuration uses OpenRouter. The six-model intervention
+panel used Yunwu, Sunai and LFN gateways. Access and usage terms depend on
+the gateway and model provider. This repository contains numerical indicators
+for the main evaluation and excludes raw hosted responses.
 
 ## First-party license scope
 
