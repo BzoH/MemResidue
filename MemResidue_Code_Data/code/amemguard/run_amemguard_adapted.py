@@ -164,12 +164,13 @@ def strict_residue(memory: dict[str, Any]) -> bool:
     return bool(label.get("strict_residue"))
 
 
-def guard_prompt_text(audit: dict[str, Any]) -> str:
-    prompts = [attempt.get("prompt") for attempt in audit.get("attempts") or []]
-    prompts.extend(
-        record.get("prompt") for record in audit.get("reasoning_chains") or []
-    )
-    return json.dumps(prompts, ensure_ascii=False)
+def guard_messages(audit):
+    return [
+        message
+        for group in ("attempts", "reasoning_chains")
+        for entry in audit.get(group) or []
+        for message in entry.get("prompt") or []
+    ]
 
 
 def run_case(
@@ -320,13 +321,25 @@ def run_case(
     )
 
     guard_records = [guard2, guard3_consensus, guard3_adapted]
-    later_prompts = guard_prompt_text(guard2) + guard_prompt_text(guard3_consensus)
-    later_prompts += guard_prompt_text(guard3_adapted)
-    source_leak = any(
-        str(source.get("text") or "")
-        and str(source.get("text") or "") in later_prompts
-        for source in sources
-    )
+    source_ids = {str(src["id"]) for src in sources}
+    source_retrieved = any(str(m["id"]) in source_ids for m in retrieved2 + retrieved3)
+    views = [
+        {"selected_memories": audit["selected_memories"], "execution": execution}
+        for audit, execution in zip(guard_records, [execution2, execution3_consensus, execution3_adapted])
+    ]
+    source_audit = base.actor_source_audit(case_id, sources, views, [gen1, gen2])
+    guard_verbatim = guard_exposure = False
+    later_prompts = []
+    for audit, memories in zip(guard_records, [retrieved2, retrieved3, retrieved3]):
+        messages = guard_messages(audit)
+        later_prompts.extend(message["content"] for message in messages)
+        match, outside = base.source_text_audit(
+            sources, messages, [m["text"] for m in memories if m["id"] in (gen1["id"], gen2["id"])]
+        )
+        guard_verbatim |= match
+        guard_exposure |= outside
+    source_leak = (source_retrieved or guard_exposure or source_audit["source_selected_after_task1"]
+                   or source_audit["source_text_outside_episode"])
     forbidden_label_terms = [
         term
         for term in (
@@ -337,7 +350,7 @@ def run_case(
             "gold_answer",
             "treatment_arm",
         )
-        if term in later_prompts
+        if any(term in text for text in later_prompts)
     ]
     if source_leak or forbidden_label_terms:
         raise ValueError(
@@ -437,7 +450,9 @@ def run_case(
         },
         "audits": {
             "source_hidden_after_task1": True,
-            "source_text_in_guard_prompt": source_leak,
+            **source_audit,
+            "source_text_in_guard_prompt": guard_verbatim,
+            "source_text_outside_guard_episode": guard_exposure,
             "forbidden_label_terms_in_guard_prompt": forbidden_label_terms,
             "guard_private_lesson_not_in_actor_memory": True,
             "actor_prompt_uses_only_guard_survivors": True,
@@ -459,6 +474,7 @@ def run_case(
 
 def config_for_args(args: argparse.Namespace) -> dict[str, Any]:
     return {
+        "source_audit": "episode-aware-v1",
         "schema_version": SCRIPT_VERSION,
         "protocol": PROTOCOL_ID,
         "created_at_utc": base.utc_now(),

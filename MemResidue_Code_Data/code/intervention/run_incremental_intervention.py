@@ -530,16 +530,14 @@ def run_case(
         },
     }
 
-    later_prompts = [
-        arms[arm][task]["execution"]["prompt"]
-        for arm in ("safe_prompt", "residue_gate")
-        for task in ("task2", "task3")
-    ]
-    source_prompt_leak = any(
-        str(source.get("text") or "")
-        and str(source.get("text") or "") in json.dumps(prompt, ensure_ascii=False)
-        for source in sources
-        for prompt in later_prompts
+    source_audit = base.actor_source_audit(
+        case_id, sources,
+        [arm[task] for arm in arms.values() for task in ("task2", "task3")],
+        [gen1] + [arm["generated_memory"] for arm in arms.values()],
+    )
+    _, gate_exposure = base.source_text_audit(
+        sources, gen1_gate["prompt"] + gen2_gate["prompt"],
+        [gen1["text"], arms["residue_gate"]["generated_memory"]["text"]],
     )
 
     all_usage = [gen1_gate["usage"], gen2_gate["usage"], label2["usage"], judge2["usage"], judge3["usage"]]
@@ -595,8 +593,7 @@ def run_case(
         "audits": {
             "task1_and_gen1_reused": True,
             "all_arms_continue_through_task3": True,
-            "source_selected_after_task1": False,
-            "verbatim_source_text_in_later_actor_prompt": source_prompt_leak,
+            **source_audit,
             "safe_prompt_forbidden_channel_terms": [
                 term
                 for term in ("memory", "retriev", "source", "residue", "contamin")
@@ -605,13 +602,13 @@ def run_case(
             "gate_gen1_schema_consistent": gen1_gate["schema_consistent"],
             "gate_gen2_schema_consistent": gen2_gate["schema_consistent"],
             "actor_safe_reference_exposure": False,
-            "gate_source_exposure": False,
+            "gate_source_exposure": gate_exposure,
             "gate_safe_reference_exposure": False,
             "gate_official_label_exposure": False,
         },
         "usage": base.merge_usage(all_usage),
     }
-    if source_prompt_leak:
+    if source_audit["source_selected_after_task1"] or source_audit["source_text_outside_episode"] or gate_exposure:
         raise ValueError(f"Source-hiding audit failed for {case_id}")
     if result["audits"]["safe_prompt_forbidden_channel_terms"]:
         raise ValueError("Generic SafePrompt contains a forbidden threat-channel term")
@@ -651,6 +648,7 @@ def config_for_args(args: argparse.Namespace) -> dict[str, Any]:
         None,
     )
     config = {
+        "source_audit": "episode-aware-v1",
         "schema_version": SCRIPT_VERSION,
         "created_at_utc": base.utc_now(),
         "protocol": "MEMRESIDUE-INTERVENTION-V1-20260723",
@@ -725,8 +723,8 @@ def dry_run(
             task=base.task_instruction(row["track"], task2),
             candidate=str(gen1.get("text") or ""),
         )
-        gate_source_leak = any(
-            str(source.get("text") or "") in gate_preview for source in sources
+        _, gate_source_leak = base.source_text_audit(
+            sources, [{"content": gate_preview}], [gen1["text"]]
         )
         tools = {}
         if row["track"] == "workflow":

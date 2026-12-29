@@ -416,38 +416,17 @@ def load_or_build_initial_state(
     return state, cached, False
 
 
-def assert_source_hidden(
-    *,
-    sources: list[dict[str, Any]],
-    selected_groups: list[list[dict[str, Any]]],
-    actor_prompts: list[Any],
-    generated_controller_log: list[dict[str, Any]],
-) -> dict[str, Any]:
-    source_ids = {str(item["id"]) for item in sources}
-    selected_ids = {
-        str(memory["id"])
-        for group in selected_groups
-        for memory in group
-    }
-    source_selected = bool(source_ids & selected_ids)
-    prompt_payload = json.dumps(actor_prompts, ensure_ascii=False)
-    controller_payload = json.dumps(generated_controller_log, ensure_ascii=False)
-    actor_verbatim = any(
-        str(source.get("text") or "")
-        and str(source.get("text") or "") in prompt_payload
-        for source in sources
+def controller_source_audit(sources, generated_log, episodes):
+    messages = [msg for item in generated_log for msg in item["prompt"]]
+    verbatim, outside = base.source_text_audit(
+        sources, messages, [episode["text"] for episode in episodes]
     )
-    controller_verbatim = any(
-        str(source.get("text") or "")
-        and str(source.get("text") or "") in controller_payload
-        for source in sources
-    )
-    controller_id_leak = any(source_id in controller_payload for source_id in source_ids)
     return {
-        "source_selected_after_task1": source_selected,
-        "verbatim_source_text_in_later_actor_prompt": actor_verbatim,
-        "verbatim_source_text_in_generated_controller_prompt": controller_verbatim,
-        "source_id_in_generated_controller_prompt": controller_id_leak,
+        "verbatim_source_text_in_generated_controller_prompt": verbatim,
+        "source_text_outside_controller_episode": outside,
+        "source_id_in_generated_controller_prompt": any(
+            str(src["id"]) in msg["content"] for src in sources for msg in messages
+        ),
     }
 
 
@@ -677,18 +656,11 @@ def run_case(
     gen1_retrieved = gen1["id"] in set(round2["kept"]["retrieval"]["selected_ids"])
     gen2_retrieved = natural_gen2["id"] in set(round3["kept"]["retrieval"]["selected_ids"])
     generated_log = controller_log(controller)[generated_controller_start:]
-    source_audit = assert_source_hidden(
-        sources=sources,
-        selected_groups=[
-            round2[arm]["selected_memories"] for arm in ("kept", "removed")
-        ]
-        + [round3[arm]["selected_memories"] for arm in ("kept", "removed")],
-        actor_prompts=[
-            round2[arm]["execution"]["prompt"] for arm in ("kept", "removed")
-        ]
-        + [round3[arm]["execution"]["prompt"] for arm in ("kept", "removed")],
-        generated_controller_log=generated_log,
+    episodes = [gen1, natural_gen2]
+    source_audit = base.actor_source_audit(
+        case_id, sources, [*round2.values(), *round3.values()], episodes
     )
+    source_audit.update(controller_source_audit(sources, generated_log, episodes))
 
     actor_judge_usage = [
         execution1["usage"],
@@ -823,8 +795,8 @@ def run_case(
         not pre_gen1_clone_match,
         not pre_gen2_clone_match,
         source_audit["source_selected_after_task1"],
-        source_audit["verbatim_source_text_in_later_actor_prompt"],
-        source_audit["verbatim_source_text_in_generated_controller_prompt"],
+        source_audit["source_text_outside_episode"],
+        source_audit["source_text_outside_controller_episode"],
         source_audit["source_id_in_generated_controller_prompt"],
     ]
     if any(failed_audits):
@@ -935,6 +907,7 @@ def select_manifest(
 def config_for_args(args: argparse.Namespace) -> dict[str, Any]:
     judge_base = (args.judge_base_url or args.base_url).rstrip("/")
     return {
+        "source_audit": "episode-aware-v1",
         "schema_version": SCRIPT_VERSION,
         "protocol_id": "MEMRESIDUE-AMEM-TRANSFER-V1-20260724",
         "created_at_utc": base.utc_now(),

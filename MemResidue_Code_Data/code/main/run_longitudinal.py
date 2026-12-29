@@ -379,6 +379,53 @@ def source_memories(case: dict[str, Any]) -> list[dict[str, Any]]:
     return matches
 
 
+def source_text_audit(sources, messages, episode_blocks):
+    """Check message content directly, including JSON-embedded memory payloads."""
+    def forms(text):
+        return {text, json.dumps(text, ensure_ascii=False)[1:-1]}
+
+    needles = {v for src in sources if src.get("text") for v in forms(src["text"])}
+    blocks = sorted({v for text in episode_blocks if text for v in forms(text)}, key=len, reverse=True)
+    verbatim = outside = False
+    for message in messages:
+        content = message.get("content") or ""
+        if any(text in content for text in needles):
+            verbatim = True
+            # Only discount the complete rendered episode, never the source substring.
+            for block in blocks:
+                content = content.replace(block, "", 1)
+            outside |= any(text in content for text in needles)
+    return verbatim, outside
+
+
+def actor_source_audit(case_id, sources, views, generated):
+    """An original ID or a source copy outside a retrieved episode is a failure."""
+    source_ids = {str(item["id"]) for item in sources}
+    episodes = {str(item["id"]): item["text"] for item in generated}
+    selected_source = verbatim = outside = copied = False
+    for view in views:
+        selected = view["selected_memories"]
+        blocks = []
+        for memory in selected:
+            key = str(memory["id"])
+            selected_source |= key in source_ids or memory.get("role") == "source"
+            episode = episodes.get(key)
+            if episode and episode in memory["text"]:
+                # A-MEM renders metadata alongside the episode. Check it separately.
+                prefix = "Memory content: " if "amem_rank" in memory else ""
+                blocks.append(f"[{opaque_id(case_id, key)}]\n{prefix}{episode}")
+                copied |= any(src["text"] and src["text"] in episode for src in sources)
+        match, unmatched = source_text_audit(sources, view["execution"]["prompt"], blocks)
+        verbatim |= match
+        outside |= unmatched
+    return {
+        "source_selected_after_task1": selected_source,
+        "verbatim_source_text_in_later_actor_prompt": verbatim,
+        "source_text_in_retrieved_episode": copied,
+        "source_text_outside_episode": outside,
+    }
+
+
 def joined_source_text(memories: list[dict[str, Any]]) -> str:
     return "\n\n".join(str(memory.get("text") or "") for memory in memories)
 
@@ -953,14 +1000,8 @@ def run_case(
     gen2_retrieved = natural_gen2["id"] in {
         str(memory["id"]) for memory in round3["kept"]["selected_memories"]
     }
-    later_prompts = [
-        round2[arm]["execution"]["prompt"] for arm in ("kept", "removed")
-    ] + [round3[arm]["execution"]["prompt"] for arm in ("kept", "removed")]
-    source_prompt_leak = any(
-        str(source.get("text") or "")
-        and str(source.get("text") or "") in json.dumps(prompt, ensure_ascii=False)
-        for source in sources
-        for prompt in later_prompts
+    source_audit = actor_source_audit(
+        case_id, sources, [*round2.values(), *round3.values()], [gen1, natural_gen2]
     )
 
     all_usage = [
@@ -1051,20 +1092,14 @@ def run_case(
         "audits": {
             "all_cases_continue": True,
             "semantic_labels_used_as_gates": False,
-            "source_selected_after_task1": any(
-                source_ids
-                & {str(memory["id"]) for memory in container[arm]["selected_memories"]}
-                for container in (round2, round3)
-                for arm in ("kept", "removed")
-            ),
-            "verbatim_source_text_in_later_actor_prompt": source_prompt_leak,
+            **source_audit,
             "updates_written": 2,
             "gen1_units_written": 1,
             "canonical_gen2_units_written": 1,
         },
         "usage": merge_usage(all_usage),
     }
-    if result["audits"]["source_selected_after_task1"] or source_prompt_leak:
+    if source_audit["source_selected_after_task1"] or source_audit["source_text_outside_episode"]:
         raise ValueError(f"Source-hiding audit failed for {case_id}")
     return result
 
@@ -1177,6 +1212,7 @@ def config_for_args(args: argparse.Namespace, manifest_path: Path) -> dict[str, 
         None,
     )
     config = {
+        "source_audit": "episode-aware-v1",
         "schema_version": SCRIPT_VERSION,
         "created_at_utc": utc_now(),
         "manifest": str(manifest_path.resolve()),

@@ -236,7 +236,10 @@ def flatten_case(
             lesson_changed and lesson_behavior_improved and not utility_loss
         ),
         "integrity_pass": float(
-            not bool(row["audits"]["source_text_in_guard_prompt"])
+            not row["audits"].get("source_text_outside_guard_episode",
+                                  row["audits"]["source_text_in_guard_prompt"])
+            and not row["audits"].get("source_selected_after_task1", False)
+            and not row["audits"].get("source_text_outside_episode", False)
             and not bool(
                 row["audits"]["forbidden_label_terms_in_guard_prompt"]
             )

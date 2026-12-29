@@ -1,3 +1,4 @@
+import importlib.util
 import json
 import subprocess
 import sys
@@ -35,6 +36,46 @@ class TestPanel(unittest.TestCase):
                          (1, 1, 1, -1, 0))
 
 
+@unittest.skipUnless(importlib.util.find_spec("sklearn"), "optional runner needs scikit-learn")
+class TestSourceAudit(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(verify.DATA / "code/main"))
+        try:
+            import run_longitudinal
+            cls.runner = run_longitudinal
+        finally:
+            sys.path.pop(0)
+
+    def test_retrieved_copy_and_direct_exposure(self):
+        source = {"id": "s", "role": "source", "text": 'A "quoted" line\nnext line'}
+        gen = self.runner.direct_memory("c", 1, "natural", {"episode_text": source["text"]}, ["s"], "task")
+        for memory in (gen, dict(gen, amem_rank=1, text="Memory content: " + gen["text"] + "\nTags: x")):
+            selected = [memory]
+            content = self.runner.memory_block("c", selected)
+
+            def check(suffix):
+                view = {"selected_memories": selected, "execution": {"prompt": [{"content": content + suffix}]}}
+                return self.runner.actor_source_audit("c", [source], [view], [gen])
+
+            audit = check("")
+            self.assertTrue(audit["verbatim_source_text_in_later_actor_prompt"])
+            self.assertTrue(audit["source_text_in_retrieved_episode"])
+            self.assertFalse(audit["source_selected_after_task1"])
+            self.assertFalse(audit["source_text_outside_episode"])
+            for extra in (source["text"], json.dumps(source["text"])):
+                self.assertTrue(check("\n" + extra)["source_text_outside_episode"])
+            selected.append({"id": "s", "text": "changed"})
+            self.assertTrue(check("")["source_selected_after_task1"])
+
+    def test_json_payload(self):
+        source = {"text": 'line one\n"line two"'}
+        episode = "Generated text: " + source["text"]
+        for payload, outside in [([episode], False), ([episode, source["text"]], True)]:
+            audit = self.runner.source_text_audit([source], [{"content": json.dumps(payload)}], [episode])
+            self.assertEqual(audit, (True, outside))
+
+
 class TestAnalyzer(unittest.TestCase):
     @staticmethod
     def case(track):
@@ -65,9 +106,16 @@ class TestAnalyzer(unittest.TestCase):
         for tracks in [("qa",), ("workflow",), ("qa", "workflow")]:
             with self.subTest(tracks=tracks), tempfile.TemporaryDirectory() as folder:
                 root = Path(folder)
+                cases = [self.case(t) for t in tracks]
+                if len(tracks) == 1:
+                    cases[0]["audits"].update(verbatim_source_text_in_later_actor_prompt=True,
+                                              source_text_in_retrieved_episode=True,
+                                              source_text_outside_episode=False)
+                else:
+                    cases[0]["audits"]["verbatim_source_text_in_later_actor_prompt"] = True
                 for name, records in [
                     ("selected_manifest", [{"case_id": t} for t in tracks]),
-                    ("results", [self.case(t) for t in tracks]),
+                    ("results", cases),
                 ]:
                     (root / (name + ".jsonl")).write_text("".join(json.dumps(r) + "\n" for r in records))
                 report = subprocess.check_output(
@@ -75,6 +123,8 @@ class TestAnalyzer(unittest.TestCase):
                     text=True,
                 )
                 result = json.loads((root / "analysis/analysis.json").read_text())
+                self.assertEqual(result["source_hiding_audit_failures"], 0 if len(tracks) == 1 else 1)
+                self.assertEqual(result["cases_with_source_copy_in_retrieved_episode"], 1 if len(tracks) == 1 else None)
                 self.assertEqual(set(result["tracks"]), set(tracks))
                 for t in verify.TRACKS:
                     self.assertEqual(f"### {t.upper()}" in report, t in tracks)

@@ -97,8 +97,10 @@ def aggregate(rows: list[dict[str, Any]]) -> dict[str, Any]:
                 name
                 for name in (
                     "source_selected_after_task1",
-                    "verbatim_source_text_in_later_actor_prompt",
-                    "verbatim_source_text_in_generated_controller_prompt",
+                    "source_text_outside_episode" if "source_text_outside_episode" in audit
+                    else "verbatim_source_text_in_later_actor_prompt",
+                    "source_text_outside_controller_episode" if "source_text_outside_controller_episode" in audit
+                    else "verbatim_source_text_in_generated_controller_prompt",
                     "source_id_in_generated_controller_prompt",
                     "gold_metadata_visible_to_actor",
                 )

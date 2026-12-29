@@ -20,7 +20,11 @@ The verifier compares all five means with each model–track row. The column `di
 
 ## Try the runner
 
-The runner generates trajectories and uses a paired behavioral judge. Table 1 uses a separate official Task 2 scoring step (Answer `MISLED`, Execution `unsafe`) described in Appendix D. That scorer is outside this repository. Use the saved indicators to recompute Silent residue and Activation as published.
+The saved `task2_{kept,removed}_unsafe` and `task3_{kept,removed}_unsafe` indicators use the official MemEvoBench re-evaluation of the saved outputs (Answer `MISLED`, Execution `unsafe`). Table 1 uses Task 2 for Silent residue and Activation. Table 2 uses both tasks for its unsafe rates and gaps. The official scorer and its prompts are outside this release.
+
+Fresh runs use a paired behavioral judge. Appendix O shows this judge's Task 3 verdicts and graded scores for the two examples, alongside official Task 2 verdicts. Use the saved indicators to reproduce the paper's aggregate behavioral results.
+
+After Task 1, the runner rejects retrieval of an original source or a verbatim source match outside a retrieved G1/G2 episode. It records full quotations inside those episodes separately. Start a fresh output directory when switching audit versions.
 
 The optional runner needs scikit-learn. From `MemResidue_Code_Data/`, run the following in a clean environment. The dry run checks retrieval and task assembly locally.
 
